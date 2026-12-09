@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-09",
+  "status": "COMPLETED_INTERNAL_COMPUTER_ASSISTED_PROOF_OF_SHARP_GLOBAL_FROUDE_BOUND",
+  "global_sharpness_established_by_recorded_proof": true,
+  "standard_wave_class": "Nontrivial finite-depth two-dimensional irrotational incompressible pure-gravity solitary graph Euler waves over a flat bed, with the standard regularity and solitary far field; regular nonstagnant and independent standard crest-stagnating extreme waves are included. Speed is relative to the far-field current.",
+  "theorem": "max_{W in R union E} F(W) = F_c, where F_c is the exact Froude number of the unique certified regular central critical wave. Equality holds only for its horizontal translates.",
+  "sharp_constant_definition": "The exact speed of the unique critical Euler wave in the certified central parameter image; the displayed decimals are strict enclosures, not the definition of the constant.",
+  "bounds": {
+    "F_c_lower": {
+      "numerator": "877187390402956285954392583771998618867590552008961845587523580867669614861015782413693516450572160177557178044028828839239342138609340981908471769792431467072741060954249451645528993670952490143800004757998537618907621885950749638156630822139467779472028084538625635662684236778493877019434154269084997522868254894417040070931032081147057743856948969970437939134360950864732249468090333077720430671629602738206052004428680115148284645466406657248827401875228434045771078061596539996979535329886272020034177758027104863",
+      "denominator": "677777739089180938216094839522822196477102762253673735997413611084792940856175568743769957024815596664403544704271437722231346957799420846142186615471252139957707175194668166385296982069533127065810107513471419009618662168055689932463530820197697133801707613154644074560266175735707401739510614602569244335521542000440438102420185820435405535251105515626828306440679148848677690297842853974672330646303042637542548509816516310527758347723607521452503024177823474507064281861382160778150553236482746053610700800000000000",
+      "decimal_display_only": 1.2942109777487651
+    },
+    "F_c_upper": {
+      "numerator": "472872865796014485943941850411280906246060228821",
+      "denominator": "365375409332725729550921208179070754913983135744",
+      "decimal_display_only": 1.2942109778531845
+    },
+    "lambda_c_lower": {
+      "numerator": "877187390402956285954392583771998618867590552008961845587523580867669614861015782413693516450572160177557178044028828839239342138609340981908471769792431467072741060954249451645528993670952490143800004757998537618907621885950749638156630822139467779472028084538625635662684236778493877019434154269084997522868254894417040070931032081147057743856948969970437939134360950864732249468090333077720430671629602738206052004428680115148284645466406657248827401875228434045771078061596539996979535329886272020034177758027104863",
+      "denominator": "523699575063218583906674668390887524221471306427249058333028949809245669857141247251525162199433629589963544351349496942194572311164490031417227695368691434578230668035885738905827137747406170179336368539460111531953473303312864223856401614844905282722821256929830858994740186569120104579748102752469877517763403963746529172887339744979608600451428923638481768135457901969641195983879896291808857446626941634468933119954021969625237815200377662670804537870118212365707301335833936294937510407461687160052121600000000000",
+      "decimal_display_only": 1.6749820549254146
+    },
+    "lambda_c_upper": {
+      "numerator": "877187390544502413302278175592399298588358956076520509591425647057725594329294405967042020010219646978462591006448234956059348839829617878539135854234819355016977861214397153146478779768836568328309172697905847623574452016650848103607472169372691677055480147718892861621639077174222635173767497012603210215013519777423607904485490769084334982563260651296817300048818950321751615419889355511608961505162699771991589703077430929664968310789732653437680374469684979890709381712490552140981014965560448236689995041972895137",
+      "denominator": "523699575063218583906674668390887524221471306427249058333028949809245669857141247251525162199433629589963544351349496942194572311164490031417227695368691434578230668035885738905827137747406170179336368539460111531953473303312864223856401614844905282722821256929830858994740186569120104579748102752469877517763403963746529172887339744979608600451428923638481768135457901969641195983879896291808857446626941634468933119954021969625237815200377662670804537870118212365707301335833936294937510407461687160052121600000000000",
+      "decimal_display_only": 1.6749820551956958
+    },
+    "F_c_display_outward_lower": {
+      "numerator": "323552744437",
+      "denominator": "250000000000",
+      "decimal_display_only": 1.294210977748
+    },
+    "F_c_display_outward_upper": {
+      "numerator": "647105488927",
+      "denominator": "500000000000",
+      "decimal_display_only": 1.294210977854
+    },
+    "all_extreme_lambda_upper": {
+      "numerator": "165390056013007401110702513928387",
+      "denominator": "99035203142830421991929937920000",
+      "decimal_display_only": 1.6700127910524782
+    },
+    "all_extreme_F_simple_strict_upper": {
+      "numerator": "12923",
+      "denominator": "10000",
+      "decimal_display_only": 1.2923
+    },
+    "central_b_image_lower": {
+      "numerator": "2977368969",
+      "denominator": "500000000000",
+      "decimal_display_only": 0.005954737938
+    },
+    "central_b_image_upper": {
+      "numerator": "3200186819",
+      "denominator": "500000000000",
+      "decimal_display_only": 0.006400373638
+    },
+    "critical_b_enclosure_lower": {
+      "numerator": "308855107",
+      "denominator": "50000000000",
+      "decimal_display_only": 0.00617710214
+    },
+    "critical_b_enclosure_upper": {
+      "numerator": "6177110637",
+      "denominator": "1000000000000",
+      "decimal_display_only": 0.006177110637
+    },
+    "central_speed_curvature_upper": {
+      "numerator": "-34378616598541848119897706152449707929556954172402577323685306492210709205539938290389510416488993234525833266303633575482150483401756199895550370904602132214610053939223942245204448307092366328459091569308366199904229140946000388358061783380915526209432149746339182949159258371863258444082946124891317415959292031075972149370187387993294294722039226039654554379436506599585658507230616129638159329726311513552067882908045120175956847783520572275727949133183724423054705214238091437746402683108301354518521989444846537196912699621800978927884986716826383947649491239603656050867706836843951380598813652858991344468308202172761439111030225992871294242182447560030921462186057239534744267443440678654203425777141640467651890646502582224038359404150532415389509530632699135740180508547729687793019561429394546518960054360967612323160289249226022903894922678016778659224139396186989274096193620517932580194782999452399137962368494895730305921473482758701974193676834623760562925789542182678779944148950132370855199720617659294030684360753111830224248285648505491547383733531916693",
+      "denominator": "2192487883104669703248385375209580639776200905331566855922373779779426163191653979818385507785765885393264782692149824674408245711927948992054010085043800027841380678790064327026871614783681446454100864437409658474115215434708779705161249237847537547982567076330702201804732758427974769027253519270028787228092170481499468240822749384856349891286045791496990302130638644745134390437910247843178348508846917952804669730128567590657393608921273396884165152784135188484251893866909455346387827327339473635717283722479966599721912076441409173227594265085199168831909832704899801654217049851631694207949958527439660923239504797677343075976721589148230576217264862066088546301684058875007187135824585726642880522895128008671065825254768936404178165393198872377281540697596264132827247671027060132450135621507264533715615535527685790165065187823476942795303575038067436521696371478052700697561413317695694822648628783688964831618433759694753823154004459216145019567902774978486497477317585890518837157466232406771969536870693549756539482477575139170999594812388147200000000000000000",
+      "decimal_display_only": -15.680185447529157
+    },
+    "low_endpoint_squared_gap_margin": {
+      "numerator": "1221871931175268076329",
+      "denominator": "1122250000000000000000000000",
+      "decimal_display_only": 1.0887698206061644e-06
+    }
+  },
+  "logical_conclusions": {
+    "all_regular_waves_compared": true,
+    "all_regular_critical_waves_compared_without_index_or_degeneracy_cutoff": true,
+    "all_independent_extreme_waves_strictly_slower_than_F_c": true,
+    "attainment_by_actual_smooth_nonstagnant_Euler_wave": true,
+    "equality_unique_up_to_horizontal_translation": true,
+    "all_standard_extreme_waves_unique_up_to_horizontal_translation": true,
+    "pairwise_order_of_every_nonmaximal_critical_speed_against_extreme_speed_asserted": false,
+    "all_critical_values_enumerated": false
+  },
+  "complete_cover": {
+    "accepted_native_intervals": 64,
+    "selected_intervals": 54,
+    "open_gaps": [],
+    "regular_domain": "(0,1/3)",
+    "central_nonstrict_interval_count": 1,
+    "strict_selected_interval_count": 53,
+    "closed_exact_join_count": 1,
+    "point_modulus_intervals_used": false,
+    "selected_sources": [
+      "ranking/low_b_reductio_exclusion_certificate.json",
+      "ranking/regular_degree7_N800_b2e-06_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b1e-05_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b2e-05_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b4e-05_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b6e-05_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b8e-05_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.000116_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00016_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00022_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00027_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00032_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.000395_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00048_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.000565_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00064_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00073_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.000825_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00092_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.001_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.0011_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.0012_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.0013_spline_candidate_cosine_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.0014_spline_candidate_cosine_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00149_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00158_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00167_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00175_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00183_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00191_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.00199_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.0024_spline_candidate_parameter_safe_direct_speed_box_tight_mass_hp0004.json",
+      "ranking/regular_degree7_N800_b0.00325_spline_candidate_parameter_safe_direct_speed_box_tight_mass_hp0005.json",
+      "ranking/regular_degree7_N800_b0.004_spline_candidate_parameter_safe_existing_jet_direct_speed_box_tight_mass_hp0005.json",
+      "ranking/regular_eighth_parameter_box_certificate.json",
+      "ranking/regular_degree7_N800_b0.0058_spline_candidate_signed_box_0p00025.json",
+      "critical/degree8_fold_predictor_certificate.json",
+      "ranking/regular_degree7_N800_b0.0065_spline_candidate_signed_box_0p00015.json",
+      "ranking/regular_degree7_N800_b0.0069_spline_candidate_chained_signed_box_0p0004.json",
+      "ranking/regular_degree7_N800_b0.0075_spline_candidate_coupled_chained_signed_box_0p0007.json",
+      "ranking/regular_degree7_N800_b0.0085_spline_candidate_eighth_speed_box_0p0008.json",
+      "ranking/regular_degree7_N800_b0.0095_spline_candidate_eighth_speed_box_0p0009.json",
+      "ranking/regular_degree7_N800_b0.0108_spline_candidate_eighth_speed_box_quadratic_radius_0p001.json",
+      "ranking/regular_degree7_N800_b0.0123_spline_candidate_eighth_speed_box_quadratic_radius_0p0011.json",
+      "ranking/regular_degree7_N800_b0.0137_spline_candidate_eighth_speed_box_quadratic_radius_0p00115.json",
+      "ranking/regular_degree7_N800_b0.01495_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.02_spline_candidate_parameter_safe_direct_speed_box_integral_remainder_h0p005.json",
+      "ranking/regular_degree7_N800_b0.0258_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.0275_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.03_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.034_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.039_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/regular_degree7_N800_b0.043_spline_candidate_unequal_parameter_direct_speed.json",
+      "ranking/pressure_capped_axis_exclusion_certificate.json"
+    ],
+    "table": "froude_sharp_cover_2026-12-09.csv",
+    "table_sha256": "a48ef2cb1fb6eedf163fa0f0947f699181d69b3bb05d49104b01c4889a672ae6"
+  },
+  "verification": {
+    "analytic_review": "New analytic arguments reviewed independently within this AI-assisted project; final root review also rederives the principal identities and endpoint argument.",
+    "numerical_evidence": "Executed complete continuous and infinite-dimensional certificates, not sampled numerical branch plots.",
+    "recursive_provenance_unique_files": 1235,
+    "recursive_provenance_edges": 7106,
+    "recursive_json_records": 705,
+    "final_review_statuses": {
+      "critical/final_aggregation_independent_review.json": "INDEPENDENT_FINAL_AGGREGATION_SOURCE_REVIEW_PASSED",
+      "extreme/independent_minimal_cover_final_review.json": "INDEPENDENT_MINIMAL_COVER_SOURCE_AND_EXACT_ARITHMETIC_REVIEW_PASSED",
+      "critical/final_all_wave_premise_audit.json": "FINAL_PREMISE_REVIEW_NO_UNRESOLVED_GAP_IDENTIFIED_IN_STATED_SCOPE_AND_ARITHMETIC_MODELS",
+      "ranking/low_b_reductio_independent_review.json": "INDEPENDENT_LOW_PARAMETER_PHYSICAL_COMPACTNESS_REVIEW_PASSED",
+      "extreme/continuous_extreme_reconstruction_final_review.json": "INDEPENDENT_EXTREME_CONSTRUCTIVE_RECONSTRUCTION_AUDIT_PASSED",
+      "extreme/final_nonlinear_residual_endpoint_tail_audit.json": "FINAL_INDEPENDENT_ANALYTIC_AUDIT_PASSED_WITH_EXPLICIT_PHYSICAL_INPUTS",
+      "critical/common_parameter_secant_independent_review.json": "INDEPENDENT_STATIC_MATHEMATICAL_REVIEW_PASSED",
+      "ranking/connected_continuum_identification_independent_review.json": "INDEPENDENT_STATIC_REVIEW_PASSED_WITH_EXPLICIT_PHYSICAL_AND_SECANT_INPUTS",
+      "ranking/all_wave_speed_glue_independent_review.json": "INDEPENDENT_REVIEW_OF_CONDITIONAL_ALL_WAVE_IMPLICATION_PASSED"
+    },
+    "external_peer_review_claimed": false,
+    "proof_assistant_formalization_claimed": false,
+    "hardware_or_compiler_formal_verification_claimed": false
+  },
+  "arithmetic_models": [
+    "Exact Python integers/Fractions and integer Fourier/convolution/grid bounds.",
+    "Arb enclosures with explicit outward conversions for transcendental and interval steps.",
+    "Classical binary64 BLAS matrix-product forward-error model, allowing FMA, for the finite central inverse/direction calculations; arbitrary dyadic factors are validated by residuals.",
+    "Explicit classical binary64 finite-vector error bounds for the continuous extreme quadrature.",
+    "Correctly rounded elementary operations with at least 64 significant binary bits and no overflow/underflow for the later regular quadrature; transcendental tables are Arb-prepared and conversions checked."
+  ],
+  "historical_claims_not_needed_for_this_logical_route": [
+    "proper-covering exhaustion of regular branches",
+    "homotopy uniqueness of extremes",
+    "uniform Mellin corner trace over a family",
+    "full physical convergence of the entire regular curve at its zero endpoint",
+    "the old basic unsafe-hypothesis parameter-energy interval",
+    "point-speed global-modulus intervals outside the new low endpoint"
+  ],
+  "external_AI_theorems_used_as_premises": [],
+  "dependency_sha256": {
+    "critical/common_parameter_secant_independent_review.json": "f098c5e82821d3b01c9b9ae6bc8bef084ebac139a8e639a36fddefe0fe1e21e2",
+    "critical/continuous_extreme_euler_reconstruction_without_homotopy.md": "97033598c5038394a1d706abf21d62751eb7f69dc6b9e46bb2c5d422c5d6f203",
+    "critical/degree8_fold_predictor_certificate.json": "e59466c2bc760a8fd0b62ca1bdcf33d2318b82285f40ba6f91e9bbe2a7613ae2",
+    "critical/final_aggregation_independent_review.json": "147c7a944382a6fb8fe051508afd7e679b6b3e649b54b78bf3f360690bec4435",
+    "critical/final_all_wave_premise_audit.json": "86362b5a9e668e264974b45abbf3a3aafd0dcb70a15dbe6b8ac279e85494db43",
+    "critical/nonlinear_flux_global_residual_comparison.md": "91c9b86e8f152f5fa2a5974344cd4f923fea2b192a26494cc6b524433ac02cab",
+    "extreme/common_parameter_secant_uniqueness.md": "836108fadf10f5dde477432d9c4f88aef7784c80e9912498bbef320f10aa1db8",
+    "extreme/continuous_extreme_reconstruction_final_review.json": "a4dbe99cca0251d173ea17d8ceabfd08e305ceddec1fc4317d3355825b14c2ca",
+    "extreme/final_nonlinear_residual_endpoint_tail_audit.json": "8a344be96f7cb71c49d5071b08b37f18f87041e25e375a2ce6c31abec356a42f",
+    "extreme/independent_minimal_cover_final_review.json": "a848ba6d9a0d69abb05fe0b41735bc36726bdf253592a5564523f727aeff4b6a",
+    "extreme/weak_primitive_flux_L1_L2_endpoint_lemma.md": "260bb084a8c6f2f3a56f9e2319f266417e35981a239cfe9395515b133f583a05",
+    "final_proof_dependency_audit.json": "41adddacbd4f061db5f893deb4a9c0437d6d666fceb2339d5bf4bb966f57425e",
+    "final_proof_dependency_audit.py": "161113f95bb59b68a7441f25f418f9aa9884f16ee368999d7f91880c85dd5b00",
+    "final_sharp_bound_certificate.py": "6ff3230a65eed82f985b65c03c43eb09ff1f0b806dfdbb350d3a3c0be0173f3f",
+    "global/all_wave_speed_comparison_glue.md": "f2cac1504931b17535c8ac907c2de54f5011fe8e2f2f1cc42e0b90e598c553f7",
+    "global/connected_continuum_common_parameter_identification.md": "0276e248fd89b223bb46437373e54d36011d89ea89bd11d93d2fb5dbc5310b98",
+    "global/final_root_mathematical_review.md": "b014dab0ecbf7e94f889f26eee5952e58a206fa8a9e38102bf300bb62b3d6268",
+    "global/regular_low_b_reductio_exclusion.md": "89afcba0fdafafcbfdaedcf55205eb502405e2a901ca3a1534f92c52182e7112",
+    "inverse/local_euler_fold_certificate.json": "673a04bc1874a5514442631471775651d4af2ba344968f9d303b105c48d3e71a",
+    "ranking/all_wave_speed_glue_independent_review.json": "bbcd55c59649e73045ce47280bd754456a07221464e6f64fa611f875e2efe44f",
+    "ranking/connected_continuum_identification_independent_review.json": "1c9b688c63a54dd5a7834e637df6ac02b314a9ae1dc6946749de86f27349bfe2",
+    "ranking/continuous_extreme_final_certificate.json": "929ccf70b759217171ccdd986d12676b4526905a1770a8d1a51745ab28040cce",
+    "ranking/independent_minimal_cover_audit.json": "01b79882dfa1a9117c723edbe8f5985fadc677eed054ae0ecc6dc79726dff601",
+    "ranking/low_b_reductio_exclusion_certificate.json": "59cf1d92318a8e81d9b3df07bf112c431b56ea97ae9cd4535fc1c11aa7c1f722",
+    "ranking/low_b_reductio_independent_review.json": "2c0aeef5b84ff5bc8d503e58df2a2150a8a496ff12dcb7bc37e5a99fef412c2d"
+  },
+  "scope_of_this_program": "This executable checks exact scalar implications, native-cover consistency, absence of gaps and current byte identity of the separately reviewed proof. It does not infer mathematical truth from labels or replace the analytic manuscripts."
+}
