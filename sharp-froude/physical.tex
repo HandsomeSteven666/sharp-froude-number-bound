@@ -1,0 +1,235 @@
+\section{From the fluid to the strip}\label{s:physical}
+
+\subsection{Elevation and orientation}
+Fix a wave with $F>1$. We use the strong maximum principle and the
+boundary point lemma in their classical forms~\cite[Ch.~3]{GT}. For
+the unbounded comparisons below, integration of $\psi_Y$ from the bed
+gives $\psi-FY\to0$ uniformly in the ends. One may therefore apply
+the bounded-domain principle on truncations with an arbitrarily small
+error on the vertical sides and then let that error tend to zero.
+
+The boundary values give $0<\psi<F$ in the fluid. On the bed
+$\psi_Y>0$. At each smooth top point the outward derivative is positive,
+so $\psi_Y>0$ there too. A stagnation crest must thus be the unique
+highest point by \eqref{eq:physical}. If the minimum depth $m\le1$ is
+attained, the contact point is smooth. Compare $\psi$ with $FY/m$.
+The latter dominates on the boundary and in the limit at infinity.
+Equality throughout would force a flat surface. At contact the boundary
+point lemma applied to $FY/m-\psi$ gives $\psi_Y>F/m$. Bernoulli then
+requires $\la/m^2<\la+2(1-m)$. This fails for $m=1$ and, for $m<1$,
+would give $\la<2m^2/(1+m)<1$. Any value below one would force an
+attained minimum. Consequently $\eta>1$ everywhere.
+Now $FY-\psi>0$ in the interior and $\psi_Y<F$ at the bed.
+The harmonic function $\psi_Y$ has nonnegative boundary values,
+positive away from a possible crest, and a positive limit at infinity.
+It is positive inside.
+
+\subsection{Reflection, including a stagnation crest}\label{s:moving}
+Let $q=X$, $p=\psi/F$ and $Y=H(q,p)$. Strict vertical increase gives
+a continuous inverse on the closed strip. Indeed, any limit point of
+inverse values at converging coordinates must have the prescribed
+stream value, which determines the limit uniquely. Away from stagnation,
+\[
+ H_p=F/\psi_Y,\qquad H_q=-\psi_X/\psi_Y .
+\]
+The end limits give $(H_q,H_p)\to(0,1)$ uniformly, and $H-p=o(p)$
+there by integration from $p=0$. On every compact $q$-interval
+$H-p\ge c_0p$ for some $c_0>0$. This follows from $\psi<FY$ in the
+interior, $\eta>1$ on top, and $H_p>1$ on the bed, by extending
+$(H-p)/p$ continuously to the bed.
+
+In these variables the Laplace equation and surface condition read
+\begin{equation}\label{eq:div}
+ \begin{gathered}
+ \operatorname{div}\mathcal J(\nabla H)=0,\qquad
+ \mathcal J(a,d)=\left(\frac a d,-\frac{1+a^2}{2d^2}\right),\\
+ \mathcal J_2(\nabla H)=\frac{H-1-\la/2}{\la}\quad(p=1).
+ \end{gathered}
+\end{equation}
+Indeed the physical derivatives are $\partial_q-(H_q/H_p)\partial_p$
+and $H_p^{-1}\partial_p$. Applying them to $-FH_q/H_p$ and $F/H_p$
+in $\Delta\psi=0$ gives
+$H_p^2H_{qq}-2H_qH_pH_{qp}+(1+H_q^2)H_{pp}=0$, which is the
+divergence equation multiplied by $H_p^3$.
+
+For a plane $q=l$ let $W(q,p)=H(2l-q,p)-H(q,p)$ on $q<l$.
+If there is a singular crest we place it at zero and initially take
+$l<0$. Reflection preserves \eqref{eq:div}. Subtracting gives
+\[
+  \operatorname{div}(A\nabla W)=0,\qquad
+  (A\nabla W)_2=W/\la\quad(p=1),
+  \qquad W=0\quad(p=0\ \text{or}\ q=l).
+\]
+Here $A$ is the average of $D\mathcal J$ along the segment between
+the two gradients. That derivative is symmetric with first minor $1/d$
+and determinant $1/d^4$. Thus $A$ is locally uniformly positive definite
+where both heights are smooth and tends to the identity when both
+arguments are in the ends. In any smooth compact neighborhood the
+divergence operator expands to $A_{ij}\partial_i\partial_j+
+(\partial_i A_{ij})\partial_j$ with bounded first-order coefficients
+and no zeroth-order term. All uses of the boundary point lemma below
+are at smooth points with an interior tangent ball. At a reflected singular crest $q=2l$, $p=1$,
+the value of $W$ is strictly positive by uniqueness of the highest point.
+Its negative part vanishes on a whole relative neighborhood of this point.
+
+We give the two comparison estimates needed to move the plane.
+On a vertical strip with nonnegative side values let $f=(-W)_+$.
+Testing the difference equation gives
+\[
+ \int \nabla f\cdot A\nabla f=\la^{-1}\int_{p=1} f^2 .
+\]
+The test is legitimate by Lipschitz truncation, with the singular
+neighborhood omitted if necessary. In the ends take $A\ge a_0 I$
+with $a_0>1/\la$. Since $f(q,0)=0$,
+$f(q,1)^2\le\int_0^1 f_p^2\dd p$ and hence $f=0$. On a strip extending
+to $-\infty$, insert a horizontal cutoff $\chi$ equal to one up to
+distance $R$ and zero beyond $2R$, with $|\chi'|\le 2/R$. The mixed
+term is bounded by
+\[
+ \tfrac12(a_0-1/\la)\int\chi^2|\nabla f|^2+
+ C\int|\chi'|^2f^2 .
+\]
+The last integral is $O(R^{-1})$ because $f$ is bounded. This proves
+the same conclusion on that strip. On a bounded strip of width $s$ with
+$A\ge a_1 I$, integrate $\partial_p(pf^2)$ and use horizontal
+Cauchy--Schwarz from a zero side. One gets
+\[
+ \int_{p=1}f^2\le\norm{f}_2^2+2\norm f_2\norm{f_p}_2
+ \le(s^2+s)\norm{\nabla f}_2^2 .
+\]
+It suffices to choose $(s^2+s)/\la<a_1$.
+
+Take $L$ so both arguments outside $[-L,L]$ give the first estimate.
+For $l$ sufficiently negative, if the reflected argument is in $[-L,L]$
+the compact lower bound $c_0p$ dominates the original $o(p)$.
+On the remaining strips both arguments are in the ends. The first
+estimate proves $W\ge0$ throughout. Move the plane right while all
+preceding planes retain this order. In the smooth case the limiting
+position is finite, since order for every plane would make $\eta$
+nondecreasing on the whole line. In the singular case stop at zero
+if reached.
+
+At any earlier limiting position continuity gives $W\ge0$.
+Unless $W$ vanishes identically, the strong principle gives strict
+positivity in the interior. A smooth top zero would have zero tangential
+derivative and, by the conormal equation, zero normal derivative, contrary
+to the boundary point lemma. At bed points away from the plane the
+inward derivative is strictly positive. These applications are local,
+with smooth coefficients and uniform ellipticity on the neighborhoods
+in question. On a compact slab separated from the plane this gives
+a positive minimum of $W/p$, including the bed by continuity. Positivity
+thus persists for nearby plane positions. Choose the left cut of the
+slab far enough for the end estimate, and the right cut close enough
+to the limiting plane for the narrow-strip estimate, uniformly for
+those positions. Both arguments on the narrow strip stay away from
+a singular crest. The two estimates continue the order, a contradiction.
+
+Thus a smooth wave reaches a symmetry plane. It cannot have two, since
+the resulting period would contradict decay. In the singular case
+symmetry before zero is impossible, so the order reaches zero.
+Starting at the right yields the reverse order there. In either case
+translate the symmetry plane to zero. Strict order at every preceding
+plane gives strict monotonicity by taking midpoints.
+
+In fact $\eta'(X)<0$ at each $X>0$. On the right half-fluid
+$\psi_X$ is harmonic, zero on the bed and axis, nonnegative on the
+surface by $\psi_X=-\psi_Y\eta'$, and tends to zero at infinity.
+It is nonzero somewhere and hence positive inside. At a top zero
+$\eta'=0$, and differentiating Bernoulli there gives
+$\psi_Y\psi_{XY}=0$. This would make the normal derivative of $\psi_X$
+zero at a boundary minimum.
+
+\subsection{A short restriction from momentum}\label{s:momentum}
+The physical pressure is
+$\mathcal P=1+\la/2-Y-|\nabla\psi|^2/2$. It is superharmonic as
+$\Delta\mathcal P=-|D^2\psi|^2$, vanishes on the surface, tends to
+$1-Y$ in the ends and has outward derivative $+1$ on the bed
+(use $\psi_X=\psi_{YY}=0$ there). A negative minimum is impossible,
+so $\mathcal P\ge0$. The horizontal momentum identity
+\[
+ \partial_X(\mathcal P+\psi_Y^2)-\partial_Y(\psi_X\psi_Y)=0
+\]
+follows by differentiation. Integrating in depth, the surface term
+cancels by $\psi_X=-\eta'\psi_Y$ and $\mathcal P=0$.
+The conserved integral is $\la+1/2$ by the end limit. It extends
+to the crest by continuity. With $a=\eta(0)-1$ and $u(Y)=\psi_Y(0,Y)$,
+symmetry and the mass flux therefore give
+\[
+ \int_0^{1+a}u\dd Y=F,\qquad
+ \int_0^{1+a}u^2\dd Y
+ =2\la+1-(2+\la)(1+a)+(1+a)^2
+ =\la(1-a)+a^2 .
+\]
+Cauchy--Schwarz gives $\la\le(1+a)(\la(1-a)+a^2)$, hence
+$\la\le1+a$ since $a>0$. Also $Q_0^2=\la-2a\ge0$ for the crest
+speed $Q_0$. In particular
+\begin{equation}\label{eq:axis}
+  \la\le2,\qquad b=\frac{Q_0^3}{3F}\le
+    \frac{(2-\la)^{3/2}}{3\sqrt\la}.
+\end{equation}
+For $\la\ge L=1.67498205$ this gives $b<0.048$, since
+$(2-L)^3<9L(0.048)^2$. This is the only high-parameter exclusion needed.
+
+\subsection{The angle equation}\label{s:angle}
+Choose the harmonic conjugate $\phi$ with
+$\phi_X=\psi_Y$, $\phi_Y=-\psi_X$ and value zero on the symmetry axis.
+The complex coordinate $(\phi+\ii\psi)/F=x+\ii p$ maps the fluid
+onto $0<p<1$. In fact along any streamline the derivative of $x$
+with respect to $X$ is $|\nabla\psi|^2/(F\psi_Y)>0$ and tends to one
+at both ends. Each streamline therefore covers exactly one whole
+horizontal line. The same holds for smooth top arcs, joined
+continuously at the crest. Continuity of $\phi$ there follows by
+connecting nearby points to the axis by paths of vanishing length
+below the monotone graph and using bounded velocity.
+Write $Z$ for the inverse map. In the interior
+\[
+ Z'=\frac{F}{\psi_Y+\ii\psi_X},\qquad \RR Z'>0 .
+\]
+Let $Q=|\nabla\psi|$ on the surface and $\theta=-\arg Z'(x+\ii)$.
+The angle is odd and $0<\theta<\pi/2$ for $x>0$.
+Surface arclength satisfies $\dd s/\dd x=F/Q$ and
+$Y_x=-(F/Q)\sin\theta$. Differentiating $Q^2+2Y=\la+2$
+yields $Q^2 Q_x=F\sin\theta$. Thus even at a stagnation crest, by
+one-sided integration,
+\begin{equation}\label{eq:J}
+ J=\frac{Q^3}{3F}=b+\int_0^x\sin\theta(t)\dd t,\qquad
+ M=J(\infty)=\frac{\la}{3},\qquad
+ \log Z'=\tfrac13\log(M/J)-\ii\theta
+\end{equation}
+on the right surface. Since $\sin\theta\ge2\theta/\pi$,
+$\theta\in L^1\cap L^2$ there. With descending unit tangent
+$(\cos\theta,-\sin\theta)$ and outward normal $(\sin\theta,\cos\theta)$,
+the analytic logarithm of the complex velocity has real part $\log Q$
+and imaginary part $\theta$ up to an additive constant. Hence
+$Q_n=-Q\theta_s$. On each smooth top arc,
+\begin{equation}\label{eq:pressure}
+ 0\ge\mathcal P_n=-\cos\theta+Q^2\theta_s
+       =-\cos\theta+3J\theta_x .
+\end{equation}
+
+Use $\widehat f(\xi)=\int_{\R}e^{-\ii x\xi}f(x)\dd x$ and the
+multiplier $\C$ of symbol $m(\xi)=\xi\coth\xi$, with $m(0)=1$.
+Half-line arguments of $\C$ are extended oddly. The imaginary part
+of $\log Z'$ is bounded in absolute value by $\pi/2$, with traces
+zero below and $-\theta$ above. Bounded harmonic uniqueness in the
+strip follows by mapping to the disk and using the Poisson formula
+on concentric circles followed by dominated convergence. The ends
+and one exceptional crest correspond to a finite set of boundary
+points, which do not change the integral. For smooth compactly supported top data, Fourier transformation in
+$x$ gives the equation $\partial_p^2\widehat u=\xi^2\widehat u$.
+The multiplier for extension from the top is
+$\sinh(p\xi)/\sinh\xi$, with value $p$ at zero. This identifies the
+Fourier transform of the strip Poisson kernel and hence applies also
+to the present bounded $L^2$ data by convolution. The upper normal
+derivative has multiplier $m$ since
+$\xi\cosh(p\xi)/\sinh\xi\le m(\xi)\le1+|\xi|$ for real $\xi$.
+This gives convergence of derivatives in $H^{-1}$ by Plancherel.
+Cauchy--Riemann and \eqref{eq:J} now give
+\begin{equation}\label{eq:angle}
+          3\C\theta=(\log J)'=\frac{\sin\theta}{J}
+               \qquad(x>0).
+\end{equation}
+This assertion on open arcs follows also by taking the normal
+derivative in distributions and identifying it with its classical
+value on compact smooth subarcs. We handle the origin below.
+

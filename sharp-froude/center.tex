@@ -1,0 +1,458 @@
+\section{An inverse estimate on the line}\label{s:inverse}
+An upper estimate on speed cannot by itself produce a wave. In the
+central row we solve for the derivative of the cumulative function.
+The advantage is that the primitive in Lemma~\ref{le:flux} is then
+available in the linearized equation.
+
+\subsection{Weighted spaces and the strip inverse}
+Write $z=kx$ and use primes for $z$-derivatives until the physical
+reconstruction. For $w(z)=\cosh z$ put
+\[
+ \norm f_w^2=\int_0^\infty w|f|^2\dd z,\qquad
+ \norm f_X^2=\int_0^\infty(w+10^{-3}/z)|f|^2\dd z .
+\]
+The space $X$ consists of functions with finite second norm.
+The additional term at zero will control division by the angle.
+Use the complex spaces for analytic continuation. The primitive
+$\mathcal I f(z)=\int_0^z f$ satisfies
+\begin{equation}\label{eq:embed}
+ \norm{\mathcal I f}_\infty\le\norm f_1
+ \le\sqrt{\pi/2}\,\norm f_w<1.26\norm f_w
+\end{equation}
+for $f\ne0$, since $\int_0^\infty\sech z\dd z=\pi/2$.
+Define the full-line multipliers
+\[
+ \widehat{\A_k f}(\xi)=\frac{\tanh(k\xi)}{\xi}\widehat f(\xi),
+ \qquad \T_k=\partial_z\A_k ,
+\]
+with value $k$ for the first symbol at zero. We indicate parity by the
+input. The first operator preserves parity and the second reverses it.
+
+\begin{lemma}\label{le:multipliers}
+For $1.05\le k_0\le1.06$ the respective operator norms of
+$\A_{k_0},\T_{k_0}$ in the $w$-norm are at most $1.18,1$.
+For $|k-k_0|\le0.01$ they are at most $1.25,1.01$.
+On odd inputs $\A_k$ has norm at most $1.3$ from $L^2_w$ to $X$.
+These operators depend holomorphically on $k$ in the open disks.
+\end{lemma}
+\begin{proof}
+For smooth compactly supported input shift the Fourier contour to
+$\xi=u\pm\ii/2$. Multiplication of the output by $e^{\pm z/2}$
+then gives the shifted symbol applied to the similarly weighted input.
+The shifts are legitimate by the rapid decay of the transform on
+horizontal lines and the absence of poles shown below. Plancherel
+on both lines and averaging the squared estimates gives the $\cosh$
+weight. Parity cancels the factor two on passing to a half-line.
+Density extends the estimates.
+
+For real $k_0$ the imaginary part of $k_0\xi$ has magnitude at most
+$0.53$. The formula
+\[
+ |\tanh(a+\ii b)|^2
+   =\frac{\sinh^2 a+\sin^2 b}{\sinh^2 a+\cos^2 b}
+\]
+gives the bound one. Integrate $\sech^2$ from zero along the segment
+to $k_0\xi$ and use $|\cosh(a+\ii b)|^2=\sinh^2 a+\cos^2 b$.
+The first bound is $1.06\tan(0.53)/0.53<1.18$.
+For complex $k$ in the stated disk and $|u|\le4$,
+$|\II(k\xi)|\le0.575$. The corresponding bounds are one and
+$1.07\tan(0.575)/0.575<1.25$. For $|u|\ge4$,
+$|\RR(k\xi)|\ge1.04|u|-0.005>4$, so the modulus of the hyperbolic
+tangent is at most $\coth4<1.01$. These estimates apply throughout
+the intervening strip and give holomorphic operator dependence by
+Cauchy's formula. For an odd $H^1$ output $g$, integration by parts
+against $-1/z$ and Cauchy--Schwarz give
+$\norm{g/z}_2\le2\norm{g'}_2$ first on smooth zero-trace tests and
+then by density. Hence
+$\int |g|^2/z\le2\norm g_2\norm{g'}_2$. Applying the two estimates
+to $g=\A_k f$ proves the last norm bound.
+\end{proof}
+
+\subsection{The equation and its derivative}
+For fixed $b,k$ and $h\in X$ put $J_h=b+\mathcal I h$ and
+\begin{equation}\label{eq:F}
+ p_h=\tfrac13\A_k(h/J_h),\qquad
+ \F(h)=h-k^{-1}\sin p_h .
+\end{equation}
+Here $h/J_h$ is extended oddly. For real $k$ the formula for $p_h$
+is equivalent to $3\C p_h=\partial_x\log J_h$ in the coordinate $x$,
+since the multiplier of $\C$ in $z$ is $k\xi\coth(k\xi)$.
+Write $h_0=P'$ for the central comparison function, so $J_{h_0}=P$
+and $p_{h_0}=p$ by the exact strip equation. Thus
+\[
+ h_0=k^{-1}(1+e)s,\qquad
+ \F(h_0)=k^{-1}es,\quad s=\sin p,\quad |e|<3\cdot10^{-29}.
+\]
+In particular $\norm s_X<1$. Indeed
+$\int ws^2\le\pi/8$, and on $(0,0.02)$ use $s\le26z$,
+on $(0.02,1)$ use $s\le1/2$, and beyond one use
+$\int s^2\le\pi/8$ to bound the extra term by $0.002$.
+
+For a variation $f$ write
+\[
+ U=\mathcal I f,\qquad u=U/P,\qquad
+ v=\tfrac13\A_k u',\qquad
+ g=\mathcal L f=f-\frac{\cos p}{k}v .
+\]
+The quotient rule gives $u'=f/P-h_0U/P^2$, so $\mathcal L=D\F(h_0)$.
+The map is analytic locally wherever $J_h$ is bounded away from zero.
+Indeed \eqref{eq:embed} gives a convergent geometric series for the
+reciprocal under small perturbations. Lemma~\ref{le:multipliers} maps
+the quotient into $X\cap H^1$ on the half-line, hence also into
+$L^\infty$. The sine series converges there, since multiplication by
+a bounded function preserves $X$ and $H^1$ is an algebra in dimension one.
+
+\begin{prop}\label{pr:inv}
+For every real central parameter, $\mathcal L:X\to X$ is bijective and
+$\norm{\mathcal L^{-1}}\le12000$.
+\end{prop}
+\begin{proof}
+We first estimate real inputs. The equation $3\C v=\partial_x u$
+holds with $u$ extended evenly. In Lemma~\ref{le:flux} take the
+integration coordinate to be $x=z/k$. The terminal value of $u$ is
+$U(\infty)/N$. Put $a=1/(P\cos p)$ and
+$E=\norm{\sqrt s\,u}_2$, $H=\norm f_w$.
+Because $3kPp'\le\cos p$ and $P'=(1+e)s/k$,
+\begin{equation}\label{eq:qprime}
+ -a'=\frac{P'-P\tan p\,p'}{P^2\cos p}
+ \ge\frac{(2/3-\eps)s}{kP^2\cos p}
+ \ge0.6\,s/P^2 .
+\end{equation}
+By \eqref{eq:one} in its general form from Lemma~\ref{le:flux},
+\[
+ 2\int_0^\infty a U(f-g)\dd z
+   =2\int_0^\infty vu\,\frac{\dd z}{k}
+   \le \frac{U(\infty)^2}{3N^2}.
+\]
+The integral of $2aUf$ is $U(\infty)^2/N+\int(-a')U^2$,
+by integrating on finite intervals and taking limits. Here $U(0)=0$
+and $a$ is bounded and decreasing. Since $N>1/3$, we obtain
+\[
+ 0.6 E^2\le 2\int\frac{ug}{\cos p}
+ \le 2\sqrt2 E\,\norm{g/\sqrt{s}}_2,\qquad
+ E\le50\norm g_X .
+\]
+Indeed $s(w+0.001/z)\ge0.01$ by \eqref{eq:geo}. For $z\le0.001$
+use $s\ge12z$ in the second term, and for $z\ge0.001$ use
+$sw\ge0.012$ in the first. Thus $\norm{g/\sqrt{s}}_2\le10\norm g_X$,
+and $20\sqrt2/0.6<50$.
+All flux hypotheses hold by \eqref{eq:embed}, boundedness of $u$
+and the multiplier estimates.
+
+The weight $s$ is small at both ends. To recover $H$, choose $\chi$
+equal to one on $[0,2.2]$, linear down to zero at $3.2$ and zero
+thereafter. Split
+\begin{equation}\label{eq:split}
+ 3v=\T_k(\chi u)+\A_k\{(1-\chi)u'-\chi'u\}.
+\end{equation}
+The product $\chi u$ is even and in $H^1$ on the line. Near zero,
+$|U|\le\sqrt z\,H$ gives
+$\norm{u}_{w,(0,0.001)}\le
+ 0.001\sqrt{\cosh(0.001)/2}\,H/0.006<0.12H$
+for $H>0$. On $[0.001,0.02]$ and $[0.02,3.2]$, respectively,
+$w/s$ is bounded by $\cosh^2(0.02)/0.012$ and
+$\cosh^2(3.2)/0.19$, both below $30^2$. Hence
+\[
+ \norm{\chi u}_w\le0.12H+30E,\qquad
+ \norm{\chi'u}_w\le30E.
+\]
+On $z\ge2.2$ we have $P\ge0.47$ and $w h_0^2\le s$ by
+\eqref{eq:geo}. Thus $\norm{(1-\chi)u'}_w\le(H+E)/0.47$.
+Substitute in \eqref{eq:split} to obtain
+\[
+ \norm v_w\le
+ \frac{0.12H+30E+1.18((H+E)/0.47+30E)}3
+ \le0.88H+23E .
+\]
+It follows that $H\le\norm g_X+0.88H+23E$, so
+$H\le10^4\norm g_X$ and $\norm v_w\le10^4\norm g_X$.
+Also $\norm{v'}_w\le(H+E)/(3\cdot0.006)\le6\cdot10^5\norm g_X$.
+The Hardy estimate of Lemma~\ref{le:multipliers} gives
+\[
+ \norm f_X\le\norm g_X+\norm v_X
+ \le \left(1+\sqrt{10^8+0.002\cdot10^4\cdot6\cdot10^5}\right)\norm g_X
+ <12000\norm g_X
+\]
+when $g\ne0$, with $f=0$ if $g=0$.
+The same non-strict bound holds on complexification by summing the
+squares of the real and imaginary estimates.
+
+To see surjectivity, compare $\mathcal L$ with
+$I-\A_k/(3kN)$. The latter has an inverse by the geometric series
+because $1.3/(3kN)<1$. The difference is compact. Here are the
+details at the two ends of the weighted space. The map
+$f\mapsto h_0 U/P^2$ from $X$ to $L^2_w$ is compact since $U$
+is uniformly bounded and equicontinuous on bounded sets of inputs
+($|U(z)-U(y)|\le H|z-y|^{1/2}$), and $h_0/P^2$ has arbitrarily
+small $L^2_w$ tails. In $\A_k((1/P-1/N)f)$ the input multiplier
+tends to zero, so it suffices to consider inputs on a fixed compact
+interval. Their images have bounded first Sobolev norms and uniformly
+small weighted tails. For the latter claim, shift the contour as in
+Lemma~\ref{le:multipliers} to $\II\xi=\pm0.6$ instead, giving a
+bound in the stronger weight $\cosh(1.2z)$, since $0.6k<\pi/2$.
+For $(\cos p-1)\A_k f$ the output multiplier itself tends to zero.
+On any fixed compact interval the outputs of $\A_k$ are uniformly
+bounded and equicontinuous by their $H^1$ bounds and the same
+square-root continuity estimate as for $U$. Arzel\`a--Ascoli gives
+uniformly convergent subsequences there. At zero the extra
+integral on $(0,\delta)$ is bounded by
+$\delta\norm{(\A_k f)'}_2^2$ for the term with weight $1/z$,
+using the zero trace, and the same argument applies to the other
+inputs. These truncations prove compactness in $X$.
+
+For clarity we give the short Fredholm argument used here and in
+Section~\ref{s:branch}. Compose with the inverse of the constant
+operator on the left. The result is an injective operator $T=I+C$
+on a Hilbert space with $C$ compact. It is bounded below, since a
+sequence of unit vectors $f_j$ with $Tf_j\to0$ would have a
+subsequence along which $Cf_j$ converges. Then $f_j=Tf_j-Cf_j$
+would converge to a unit kernel vector. Hence every $T^j$ has
+closed range $R_j$. If $R_1$ were proper, injectivity would give
+$R_{j+1}\subsetneq R_j$ for all $j\ge0$. Choose unit vectors
+$f_j\in R_j$ orthogonal to $R_{j+1}$. For $l>j$,
+$Cf_j-Cf_l=-f_j+(Tf_j-Tf_l+f_l)$ has norm at least one, because
+the parenthesis lies in $R_{j+1}$. This contradicts compactness.
+Thus $T$ and consequently $\mathcal L$ are onto.
+\end{proof}
+
+
+\section{Construction and isolation of the fastest wave}\label{s:true}
+
+\subsection{Control of two parameter derivatives}
+The speed is almost stationary near the middle of the central row.
+A bound on the values alone would allow an undetected pair of very
+close maxima. We therefore solve on a small complex disk about
+\emph{every} real parameter and use the Cauchy estimates.
+
+Fix $t_0\in[-1,1]$ and put $\delta=10^{-8}$. Its closed $\delta$-disk
+lies in $\mathcal E_{1.1}$. Indeed the sum of distances to $\pm1$
+is at most $2+2\delta<1.1+1/1.1$.
+In the following bounds let $d=|t-t_0|\le\delta$.
+The analytic determinations of $k,S$ continue their positive real
+values. Since $|1-c^2|>0.75$ and $|\partial_t c|<4\cdot10^{-6}$,
+$|\partial_t k|<10^{-5}$. The logarithmic derivatives of $k,S,N$
+have magnitude below $10^{-4}$, using $N=S/(3ck)$.
+Use the analytic formulas
+\begin{equation}\label{eq:complex}
+ P=NQ^{3/2}/B^3,\qquad s=S\sinh z\, W/\sqrt Q,\qquad
+ \cos p=V/\sqrt Q,\qquad h_0=(1+D/X)s/k .
+\end{equation}
+All powers are taken from the positive values on the real interval.
+For $z>0$ the bounds \eqref{eq:rates} give logarithmic derivatives
+of $P,s,\cos p$ below $0.05$ in magnitude. In particular
+\[
+ \left|\frac{P(t)}{P(t_0)}-1\right|,
+ \ \left|\frac{s(t)}{s(t_0)}-1\right|,
+ \ \left|\frac{\cos p(t)}{\cos p(t_0)}-1\right|\le0.06d .
+\]
+For example the logarithmic derivative of $P$ is bounded by
+$10^{-4}+\tfrac32(0.025)+3(0.001)$ and
+$e^{0.05d}-1\le0.06d$. The relative change of $h_0$ is at most $0.07d$.
+For this last assertion the disk of radius $0.001$ about any point
+of the $\delta$-disk is also inside the ellipse by the distance test.
+Thus $|\partial_t(D/X)|\le3\cdot10^{-26}$ by Cauchy's estimate.
+At $z=0$ inequalities for vanishing functions hold in the undivided
+form by continuity.
+
+These formulas are holomorphic in the indicated spaces. Indeed
+pointwise holomorphy with the uniform integrable square majorants
+above gives the Banach-valued Cauchy formula by integration, and
+$\mathcal I$ is bounded into the uniform norm.
+The identities $P=b+\mathcal I h_0$, $\sin p_{h_0}=s$ and
+$\cos p_{h_0}=V/\sqrt Q$ hold on the real interval. They continue to
+the disk by the identity theorem, the cosine identity being used in
+the uniform norm. Consequently
+\begin{equation}\label{eq:defect}
+             \norm{\F_t(h_0(t))}_X<4\cdot10^{-29}.
+\end{equation}
+The subscript denotes the parameters $b(t),k(t)$ in \eqref{eq:F}.
+
+We detail the operator variation, since multiplying a small residual
+by an uncontrolled parameter derivative would lose the information
+on curvature. Write $P_0=P(t_0)$ and $h_{00}=h_0(t_0)$.
+For $\norm f_X\le1$ the two terms in
+$J_t f=f/P(t)-h_0(t)\mathcal I f/P(t)^2$ have $w$-norms at $t_0$
+at most 167 and 1300, respectively. In fact
+\[
+ \left\|\frac{h_{00}\mathcal I f}{P_0^2}\right\|_w^2
+ \le\frac{1.26^2}{2}\int_0^\infty\frac{h_{00}}{P_0^4}\dd z
+ \le\frac{1.26^2}{6(0.006)^3}<1300^2 ,
+\]
+because $w h_{00}=(1+e)ws/k\le(1+3\cdot10^{-29})/(2\cdot1.05)<1/2$
+by \eqref{eq:geo}. In the last step we integrate
+$h_{00}/P_0^4=-(P_0^{-3})'/3$ and drop the negative term at infinity.
+The relative changes of
+$1/P$ and $h_0/P^2$ are at most $0.07d$ and $0.21d$ by the preceding
+quotient bounds. For the second ratio one uses
+$(0.07+2(0.06)+0.06^2d)/(1-0.06d)^2<0.21$ after factoring out $d$.
+Thus $\norm{J_t}_{X\to L^2_w}\le1500$ and
+$\norm{J_t-J_{t_0}}_{X\to L^2_w}\le400d$.
+By Lemma~\ref{le:multipliers} and Cauchy's estimate on the $k$-disk,
+\[
+ \norm{\A_{k(t)}-\A_{k(t_0)}}_{L^2_w\to X}
+ \le\frac{1.3\cdot10^{-5}d}{0.01-10^{-5}d}<0.002d
+\]
+for $d>0$ on odd inputs. The factor $\cos p/k$ has modulus at most
+two and varies by at most $0.1d$. Subtract the products in
+$\mathcal L_t=I-(\cos p/(3k))\A_k J_t$, changing one factor at a time.
+The resulting bound is
+\begin{equation}\label{eq:ldiff}
+ \norm{\mathcal L_t-\mathcal L_{t_0}}
+ \le(0.1\cdot1.3\cdot1500+2\cdot0.002\cdot1500+
+           2\cdot1.3\cdot400)d/3\le2000d .
+\end{equation}
+
+For $\norm{h-h_0(t)}_X\le r=10^{-24}$,
+$|J_h|>0.005$ and $\norm h_w<2$. To bound the second derivative,
+put $B(h)=h/J_h$. Its first derivative is $f/J_h-h\mathcal I f/J_h^2$,
+and
+\[
+ B''(h)[f,g]=-\frac{f\mathcal I g+g\mathcal I f}{J_h^2}
+                +\frac{2h(\mathcal I f)(\mathcal I g)}{J_h^3}.
+\]
+For unit inputs their $w$-norms are bounded by
+$200+2(1.26)200^2<1.1\cdot10^5$ and
+$2(1.26)200^2+4(1.26)^2 200^3<6\cdot10^7$.
+The map $\A_k/3$ on odd data has norm below one into both $X$ and
+$L^\infty$, the latter by
+$\norm v_\infty^2\le2\norm v_2\norm{v'}_2$ and Lemma~\ref{le:multipliers}.
+Thus $p_h$ differs from $p_{h_0}$ in supremum norm by at most
+$1.1\cdot10^5 r$. The sine and cosine of $p_h$ have moduli below
+three by the addition formulas and \eqref{eq:complex}.
+The chain rule, using one $L^\infty$ factor for the product of first
+derivatives, now gives
+\[
+            \norm{D^2\F_t(h)}\le
+            3\{(1.1\cdot10^5)^2+6\cdot10^7\}<10^{12}.
+\]
+
+\begin{prop}\label{pr:local}
+For every real $t\in[-1,1]$ the central row gives a real solution
+$h_*(t)$ of \eqref{eq:F}. Its speed square
+$\lambda(t)=3(b(t)+\int_0^\infty h_*(t)\dd z)$ satisfies
+\begin{equation}\label{eq:errors}
+ |\lambda-\Lambda|<4\cdot10^{-24},\quad
+ |\lambda'-\Lambda'|<4\cdot10^{-16},\quad
+ |\lambda''-\Lambda''|<8\cdot10^{-8}
+\end{equation}
+where these derivatives are with respect to $t$.
+\end{prop}
+\begin{proof}
+Use the map on the correction
+\[
+       l\longmapsto l-\mathcal L_{t_0}^{-1}\F_t(h_0(t)+l).
+\]
+On $\norm l_X\le r$ its Lipschitz constant is at most
+$12000(2000\delta+10^{12}r)<0.25$ by \eqref{eq:ldiff}.
+Its value at zero has norm below $12000\cdot4\cdot10^{-29}=0.48r$.
+Thus it maps the closed ball into itself. Iterating from zero gives
+uniform convergence to a unique correction, holomorphic inside the
+disk and real at real parameters. Fixed points on overlapping disks
+agree because each solves the same equation in the same correction
+ball. Since the integral of $h_0$ equals $N-b$, the speed difference
+is bounded on the disk by $3(1.26)r<4\cdot10^{-24}$.
+Cauchy's bounds of orders one and two give \eqref{eq:errors}.
+\end{proof}
+
+\subsection{Return to the Euler equations}\label{s:reconstruction}
+For a real solution just constructed put
+$J(x)=b+\mathcal I h_*(kx)$, $\theta(x)=p_{h_*}(kx)$,
+$M=\lambda(t)/3$ and $F=\sqrt{3M}$. Then $J_x=\sin\theta$,
+$3\C\theta=(\log J)'$ and $J$ stays strictly positive.
+By the supremum estimate above, $|\theta|<\pi/4+10^{-18}$.
+We give the reconstruction explicitly to verify both free-boundary
+conditions.
+
+Extend $J$ evenly and $\theta$ oddly. The input $h_*/J_{h_*}$
+is in $L^2$ on the line after odd extension, so the multiplier in
+\eqref{eq:F} gives $\theta\in H^1$. Also $J-M\in L^2$ since
+$|\int_z^\infty h_*|\le\norm{h_*}_w(\int_z^\infty 1/w)^{1/2}$
+decays exponentially. If $\theta\in H^j$ for $j\ge1$, the chain
+and product rules give $J-M\in H^{j+1}$ from $J_x=\sin\theta$,
+and $(\log J)'\in H^j$ since $J$ is bounded below. The inverse
+multiplier $1/m$ gains one derivative. Induction therefore gives
+smoothness, including across the origin. Sobolev embedding and decay
+give zero end limits for $\theta,\log(J/M)$ and their derivatives.
+
+On $0<\II\zeta<1$ take the harmonic function with top value $-\theta$
+and bottom value zero and use it as the imaginary part of an analytic
+function $L_0$. Its conjugate real part on top has derivative
+$-\C\theta$, so its additive constant can be fixed to give
+$\RR L_0=\tfrac13\log(M/J)$ there. This real part has zero normal
+derivative at the bed by Cauchy--Riemann. In Fourier variables its
+extension from the top uses $\cosh(p\xi)/\cosh\xi$. Indeed differentiating
+the top imaginary extension and using $3\C\theta=(\log J)'$
+gives precisely the two Cauchy--Riemann equations for these extensions.
+Both parts vanish uniformly in the ends. To see uniformity, their
+Fourier integrands depend continuously on the vertical coordinate
+in $L^1$ by the bounded multipliers and the $H^1$ traces. The compact
+image of $[0,1]$ admits finite $L^1$ nets, to which one applies the
+Riemann--Lebesgue lemma.
+
+Set $Z'=\exp L_0$, place the bed at $Y=0$ and fix the horizontal
+translation by symmetry. The maximum principle gives
+$|\II L_0|\le\pi/4+10^{-18}$, so $\RR Z'$ has a positive lower bound.
+For distinct points the quotient of their image difference by their
+difference is the integral of $Z'$ along the connecting segment,
+with positive real part. This proves global injectivity.
+On each horizontal line the physical horizontal coordinate increases
+onto the line since $Z'\to1$. At fixed physical $X$, the derivative
+of $Y$ in the vertical strip variable is $|Z'|^2/\RR Z'>0$ by the
+Jacobian formula. The image is exactly the region between the bed and
+the top graph, whose end depth is one by vertical integration of $Z'$.
+
+Define $\psi(Z(x+\ii p))=Fp$. It is harmonic, has the required two
+traces and $\psi_Y=F\RR Z'/|Z'|^2>0$.
+On the surface $|\nabla\psi|^2=F^2(J/M)^{2/3}$ while
+\[
+ Y_x=-(M/J)^{1/3}\sin\theta
+     =-\frac{\dd}{\dd x}\left(\frac{F^2}{2}(J/M)^{2/3}\right),
+\]
+where $F^2=3M$ and $J_x=\sin\theta$ were used in the last equality.
+Integration from infinity gives exactly \eqref{eq:physical}.
+The pressure defined in Section~\ref{s:momentum} then satisfies the
+steady momentum equations because the velocity is irrotational.
+The wave is nonflat since $b<M$ and has $F>1$.
+Section~\ref{s:moving} places its unique crest at the symmetry axis.
+Thus its physical crest parameter and speed square are indeed $b(t)$
+and $\lambda(t)$.
+
+\subsection{The unique critical point}
+The scalar checks in \code{center\_scalars} give
+\begin{equation}\label{eq:scalar}
+ \begin{gathered}
+ 0.00014<b'(t)<0.00016,\qquad -8\cdot10^{-6}<\Lambda''(t)<-7\cdot10^{-6},\\
+ \Lambda'(-1)>7\cdot10^{-6},\qquad\Lambda'(1)<-7\cdot10^{-6}.
+ \end{gathered}
+\end{equation}
+To obtain them, evaluate $c,c',c''$ on each of 32 closed pieces.
+For interval argument $t$ substitute
+$c(t)+c'(t)u+\tfrac12 c''(t)u^2$ into
+$\tan(\arccos c)/\arccos c$ modulo $u^3$. The quadratic coefficient
+is half the second derivative by the chain rule. With
+$u_0=1+\sum d_j$, the derivative of $b$ is
+$\Lambda'u_0^3/3+\Lambda u_0^2 u_0'$.
+Equations \eqref{eq:errors} and \eqref{eq:scalar} imply strict
+concavity of $\lambda$, with a unique stationary point $t_c$ in
+$(-1,1)$. The strictly increasing $b(t)$ makes this a strict maximum
+in the physical crest parameter as well.
+
+For the displayed enclosures it is convenient to maximize $\Lambda$
+first. Its derivative vanishes exactly where $c'$ vanishes, since
+$\tan k/k$ has positive derivative on $(0,\pi/2)$ by
+$k>\sin k\cos k$. The signs of $c'$ bracket that point in
+\[
+ I_*=[-0.000134471175116,\,-0.000134471175115].
+\]
+Interval evaluation on $I_*$ and enlargement by $4\cdot10^{-24}$
+give the asserted $\la_c$ bounds, since maxima of two functions on the
+same compact interval differ by at most their uniform distance.
+Taking outward square roots gives the bounds on $F_c$.
+For the parameter itself the distance from $t_c$ to the stationary
+point of $\Lambda$ is at most $4\cdot10^{-16}/(7\cdot10^{-6})$
+by the mean value theorem. The resulting $b$ error is below $10^{-14}$.
+The verified bracket is
+\begin{equation}\label{eq:bc}
+              0.00617710638848<b(t_c)<0.00617710638852 .
+\end{equation}
+

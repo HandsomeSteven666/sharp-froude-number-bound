@@ -1,0 +1,179 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[sc]{mathpazo}
+\usepackage[scaled=.91]{helvet}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx,array}
+\usepackage[inner=30mm,outer=30mm,top=27mm,bottom=28mm,headheight=23pt,headsep=7mm]{geometry}
+\usepackage{fancyhdr,xcolor,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{deep}{HTML}{14354D}
+\definecolor{sea}{HTML}{006E72}
+\definecolor{rulegray}{HTML}{9EB4B8}
+\usepackage{titlesec}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+\usepackage[font=small,labelfont={bf,color=deep},labelsep=period]{caption}
+\widowpenalty=5500
+\clubpenalty=5500
+\hypersetup{pdftitle={The sharp Froude number for irrotational solitary gravity waves},pdfauthor={Xiuzhi Yang},pdfsubject={Finite-depth water waves and a computer-assisted global speed comparison}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{deep}Xiuzhi Yang}
+\fancyhead[R]{\small\sffamily\color{deep}The sharp Froude number for solitary waves}
+\fancyfoot[C]{\sffamily\small\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .35pt\hfill}}
+\titleformat{\section}{\color{deep}\Large\bfseries}{\thesection}{.72em}{}
+\titleformat{\subsection}{\color{deep}\large\bfseries}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{2.1ex plus .7ex minus .3ex}{1ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .6ex minus .2ex}{.65ex}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{.15em plus .03em}
+\setlength{\emergencystretch}{2em}
+\linespread{1.045}
+\setcounter{secnumdepth}{2}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathcal C}
+\newcommand{\A}{\mathcal A}
+\newcommand{\F}{\mathcal F}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\T}{\mathcal T}
+\newcommand{\la}{\lambda}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\RR}{\operatorname{Re}}
+\newcommand{\II}{\operatorname{Im}}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\code}[1]{\texttt{#1}}
+\numberwithin{equation}{section}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{deep}\LARGE\bfseries The sharp Froude number for irrotational\\[3pt]
+solitary gravity waves\par}
+\vspace{.65em}
+{\large Xiuzhi Yang\par}
+\end{center}
+\begin{abstract}
+We determine the largest speed of a two-dimensional irrotational solitary
+gravity wave of prescribed far-field depth. The maximizer is smooth,
+has no stagnation point and is unique up to translation. Its Froude number
+lies between $1.29421097780097479892609$ and
+$1.29421097780097479892611$. A wave with an independently prescribed
+stagnation crest is strictly slower. The comparison uses the cube of the
+relative speed on the free surface. At each point we take the tangent
+to the sine at the angle belonging to the smaller of two such quantities.
+This choice gives a continuous relative entropy at every crossing and
+requires no quantitative bound on the physical slope. A second use of
+the same integral identity gives an inverse estimate near the maximum.
+The finite part of the proof verifies polynomial inequalities on the
+entire half-line by ball arithmetic.
+\end{abstract}
+
+\section{The speed problem}\label{s:intro}
+At a stagnating crest, Bernoulli's law fixes the height once the speed
+is known. It gives no ordering of the speeds of different waves.
+To find the fastest wave we must compare different crest conditions,
+including solutions given independently of a continuation procedure.
+
+Take the speed $c>0$ relative to the far-field current. With gravity $g$
+and undisturbed depth $d$, put $F=c/\sqrt{gd}$ and $\la=F^2$. We use
+units in which $g=d=1$. In physical coordinates $(X,Y)$ the fluid is
+$0<Y<\eta(X)$, with $\eta>0$ continuous, nonconstant and tending to
+one at both ends. The relative velocity is $(-\psi_Y,\psi_X)$.
+Incompressibility, irrotationality, the streamline conditions and
+Bernoulli's law give
+\begin{equation}\label{eq:physical}
+ \Delta\psi=0,\quad \psi(X,0)=0,\quad
+ \psi(X,\eta(X))=F,\quad
+ |\nabla\psi(X,\eta(X))|^2+2\eta=\la+2.
+\end{equation}
+We require $\nabla\psi\to(0,F)$ uniformly through the depth as
+$|X|\to\infty$. The stream function is continuously differentiable
+up to the boundary, with continuous velocity there. We consider smooth
+nonstagnating graphs and also graphs smooth except at a single crest
+where the relative velocity vanishes. Smoothness includes the flow up
+to every smooth boundary arc. No crest angle or membership in a
+bifurcation family is prescribed. This is the pure-gravity problem with a
+horizontal bed. Flat flows are excluded.
+
+\begin{theorem}\label{th:main}
+Among the waves just defined there is a unique maximizer up to horizontal
+translation. It is smooth and nonstagnating. Write $F_c$ for its Froude
+number and $\la_c=F_c^2$. Then
+\begin{align*}
+ 1.29421097780097479892609 &< F_c < 1.29421097780097479892611,\\
+ 1.67498205506055528378260 &< \la_c < 1.67498205506055528378263 .
+\end{align*}
+Every wave with a stagnation crest has $F<1.2923$. In dimensional
+variables the sharp upper bound is $c\le F_c\sqrt{gd}$.
+\end{theorem}
+
+\clearpage
+\input{geometry}
+\paragraph{Relation to the water-wave literature.}
+The integral formulation of solitary waves goes back to classical work
+including Amick and Toland~\cite{AT}. Craig and Sternberg~\cite{CS}
+studied symmetry, Wheeler~\cite{Wheeler} global continuation, and
+Kozlov, Lokharu and Wheeler~\cite{KLW} subcritical nonexistence.
+For the earlier speed bound and the numerical prediction of the sharp
+value see Lokharu and Weber~\cite{LW}. We give the physical reductions
+used here, including the symmetry argument at a stagnation crest.
+Only $F>1$ can compete with the wave constructed below. This observation
+allows us to dispense with a classification at or below critical speed.
+
+\paragraph{How the proof works.}
+The coordinate $x$ on the surface will be a normalized potential.
+Let $Q$ be the relative speed and $\theta$ the angle of descent on the
+right. The variables that carry the comparison are
+\[
+       J=Q^3/(3F),\qquad b=J(0),\qquad M=J(\infty)=\la/3.
+\]
+The physical laws become $J'=\sin\theta$ and
+$3\C\theta=(\log J)'$ for a positive strip operator $\C$.
+The first equation connects a local angle to the total speed. The
+second says exactly how the other points of the surface constrain that
+angle. In Sections~\ref{s:physical}--\ref{s:flux} we extract a
+one-sided integral inequality from the latter equation.
+
+In Section~\ref{s:compare} we use the former equation to reverse the
+inequality up to a controllable error. In particular two supercritical
+regular waves with the same $b$ coincide. We construct comparison
+functions that satisfy the strip equation identically, so just one
+scalar differential error remains. Sections~\ref{s:rational}
+and~\ref{s:finite} turn this error into finite polynomial tests.
+Near the maximum we need existence and a curvature estimate as well.
+Sections~\ref{s:inverse}--\ref{s:true} supply both.
+Section~\ref{s:finish} proves the theorem by an exact interval cover.
+The precise definition of $F_c$ is the speed at the unique stationary
+point of the reconstructed family in Section~\ref{s:true}.
+
+The proof is computer-assisted. Its inputs are the rational data in
+\code{proof/data} and the inclusion arithmetic specified in
+Section~\ref{s:finite}. The table in Appendix~\ref{s:table} gives the
+complete finite comparison. No numerical continuation or conjectured
+location of the other turning points enters the quantifiers.
+
+Figure~\ref{fig:wave} indicates the scale of the local comparison.
+Section~\ref{s:branch} also describes the supercritical family and
+constructs its stagnating endpoint.
+
+\input{physical}
+\input{comparison}
+\input{polynomials}
+\input{center}
+\input{conclusion}
+\end{document}

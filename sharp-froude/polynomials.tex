@@ -1,0 +1,254 @@
+\section{Rational functions on the strip}\label{s:rational}
+
+We now build the pairs used in Proposition~\ref{pr:compare}. An
+approximation to an angle would ordinarily require bounding a singular
+integral at every output point. There is a simpler choice of unknown.
+Approximate the analytic reciprocal derivative $1/Z'$ itself.
+Its argument and log modulus are then conjugate by construction.
+The remaining differential identity becomes polynomial after a change
+of variable.
+
+\subsection{A representation with positive denominators}
+Use a parameter $t\in[-1,1]$. Each data file specifies positive
+numbers $a_j$, a polynomial $c(t)$ in $(0,1)$, and real polynomials
+$d_j(t)$, $1\le j\le n$. In this section $c$ denotes a cosine.
+Put
+\begin{equation}\label{eq:trialmass}
+\begin{gathered}
+ k=\arccos c,\qquad S=\sqrt{1-c^2},\qquad
+ \Lambda=\frac{\tan k}{k},\qquad N=\Lambda/3,\\
+ R(\zeta)=1+\sum_{j=1}^n\frac{a_jd_j}{a_j+\cosh(k\zeta)-c}.
+\end{gathered}
+\end{equation}
+For $0\le\II\zeta\le1$ the real part of each denominator is at least
+$a_j$. On top put $z=kx$, $y=\cosh z-1$ and $T=y(y+2)=\sinh^2 z$.
+At fixed $t$ define the polynomials
+\begin{align}
+ B_j&=y^2+2(ca_j+S^2)y+a_j^2,\qquad B=\prod_j B_j,\notag\\
+ V&=B+\sum_j a_jd_j(a_j+cy)\prod_{i\ne j}B_i,\qquad
+ W=-\sum_j a_jd_j\prod_{i\ne j}B_i,\label{eq:VW}\\
+ Q&=V^2+S^2TW^2 .\notag
+\end{align}
+From now on the symbol $Q$ in polynomial formulas denotes this numerator.
+Multiplying by the conjugate denominator gives
+\[
+ R(x+\ii)=\frac{V+\ii S\sinh z\,W}{B},\qquad
+ q=|R(x+\ii)|^2=Q/B^2 .
+\]
+If $V,W>0$ for $y\ge0$, then the real part of $R$ is positive on
+the top. It is positive throughout the strip as well. Indeed extend
+to $-1\le\II\zeta\le1$ by conjugation and apply the minimum principle,
+using $R\to1$ uniformly at both ends. Thus the analytic logarithm is
+single-valued, is real on the bed, and on top gives the pair
+\begin{equation}\label{eq:pair}
+ p=\arg R,\qquad P=Nq^{3/2},\qquad
+ \sin p=S\sinh z\,W/\sqrt Q,\qquad \cos p=V/\sqrt Q.
+\end{equation}
+It has $P(0)=N(1+\sum_j d_j)^3$ and $P(\infty)=N$.
+The imaginary part of $\log R$ has upper normal derivative $\C p$.
+The real part is $\frac13\log(P/N)$ on top. Cauchy--Riemann gives
+$3\C p=(\log P)'$ exactly.
+
+\subsection{The finite inequalities}
+Subscripts $y$ denote polynomial differentiation. Introduce
+\begin{align}
+ X&=2cWB^4,\qquad D=Q(Q_yB-2QB_y)-X,\notag\\
+ H&=V\{(y+1)W+TW_y\}-TWV_y,\label{eq:polys}\\
+ G&=cVB^3-S^2QH,\qquad A=V^2-S^2TW^2 .\notag
+\end{align}
+The symbols in \eqref{eq:polys} are local to the polynomial tests.
+Since $q_y=(Q_yB-2QB_y)/B^3$ and $y_x=k\sinh z$,
+\[
+ \frac{P_x}{\sin p}
+ =\frac{\Lambda k}{2S}\,\frac{Q(Q_yB-2QB_y)}{WB^4}
+ =1+\frac D X .
+\]
+Also $p_z=SH/Q$, by differentiating the argument, so
+\[
+ \frac{3Pp_x}{\cos p}=\frac{S^2QH}{cVB^3}.
+\]
+The factors $\sinh z$ cancelled in the first formula for $z>0$.
+The resulting quotient has a finite limit at zero. The equality
+$\Lambda k=S/c$ explains the choice of $\Lambda$. It incorporates
+the linear far-field dispersion relation.
+
+We use the notation $f\succ0$ when all coefficients from the constant
+through the leading term are strictly positive. A sufficient finite
+test is
+\begin{equation}\label{eq:finite}
+ \begin{gathered}
+ V,W,X,G,A\succ0,\qquad \deg D\le\deg X,\\
+ |[y^i]D|\le\eps[y^i]X\quad (0\le i\le\deg D).
+ \end{gathered}
+\end{equation}
+In fact $A>0$ gives $p<\pi/4$, $G>0$ gives pressure, and the triangle
+inequality for powers of $y\ge0$ gives $|D/X|\le\eps$ on the
+whole half-line, including arbitrarily large $x$.
+
+\paragraph{Choice of data.}
+The pole distances cover the small scale at the crest and the scale
+of the depth. A practical way to obtain the numbers is to distribute
+the distances on a logarithmic grid, fit the reciprocal derivative,
+then reduce the error $qq_y/2-cW/B$ on a logarithmic grid in $\sinh z$.
+One can fix $1+\sum d_j$ as the local continuation variable. The
+Taylor coefficients of $c,d_j$ are obtained successively by solving
+linear least-squares problems with the linearization at the midpoint.
+This explains why simple poles and one extra scalar suffice.
+The proof below accepts arbitrary rational coefficients subject to its
+tests. Their generation and the conditioning of the fitting problems
+are immaterial to the inequalities.
+
+\section{Uniform verification in the parameter}\label{s:finite}
+The distinction between a value at a parameter node and a bound on an
+interval is particularly important here. We give the enclosure used
+for each coefficient of \eqref{eq:finite}, including the much smaller
+defect in the central interval.
+
+\subsection{Interpolation with an explicit tail}
+Let $f(t)$ be any one coefficient. It is a polynomial, but it can have
+high degree. For $\rho\ge1$ write $\mathcal E_\rho$ for the filled
+ellipse with boundary $(u+u^{-1})/2$, $|u|=\rho$, including the
+convention $\mathcal E_1=[-1,1]$. On $\mathcal E_3$ we have $|t|\le5/3$.
+For every input polynomial $a$ enclose $a(t)$ in the rectangle
+\[
+  a(0)+[-r_a,r_a]+\ii[-r_a,r_a],\qquad
+  r_a=\sum_{j\ge1}|[t^j]a|\,(5/3)^j .
+\]
+Evaluating \eqref{eq:VW}--\eqref{eq:polys} with these rectangles gives
+an upper bound $K$ for $|f|$ on $\mathcal E_3$.
+For $m$ nodes $\alpha_i=(2i+1)\pi/(2m)$, $0\le i<m$, define
+\begin{equation}\label{eq:dct}
+ h_j=\frac{2-\mathbf1_{j=0}}m\sum_{i=0}^{m-1}
+ f(\cos\alpha_i)\cos(j\alpha_i),\qquad
+ I_m f=\sum_{j=0}^{m-1}h_j T_j,\qquad T_j(\cos v)=\cos(jv).
+\end{equation}
+Here $T_j$ are Chebyshev polynomials. For $1\le\rho\le1.1$ set
+\[
+             E_m=4K\,\frac{(\rho/3)^m}{1-\rho/3}.
+\]
+Then on $\mathcal E_\rho$,
+\begin{align}
+ |f-h_0|&\le\sum_{j=1}^{m-1}\rho^j|h_j|+E_m,\label{eq:cheb}\\
+ |f'|&\le\sum_{j=1}^{m-1}j^2\rho^j|h_j|+8m^2E_m.\label{eq:chebd}
+\end{align}
+
+For completeness, the Laurent polynomial $f((u+u^{-1})/2)$ has
+equal coefficients at $j$ and $-j$. Cauchy's estimate on $|u|=3$
+bounds its positive coefficients by $K3^{-j}$. The corresponding
+coefficients in the $T_j$ expansion are at most $2K3^{-j}$.
+Summing the elementary geometric series for the cosines at
+$\alpha_i$ gives discrete orthogonality, with squared norms $m$ for
+the constant and $m/2$ for $1\le j<m$. In detail,
+$\sum_i\cos(l\alpha_i)=0$ for $1\le l<2m$, by taking the real part
+of $e^{\ii l\pi/(2m)}\sum_i e^{\ii l\pi i/m}$.
+Thus \eqref{eq:dct} reproduces every $T_j$ of degree below $m$.
+For $j\ge m$, reducing $j$ modulo $2m$ and reflecting about $m$
+gives the same samples up to sign as a lower mode, or all zeros
+at residue $m$. Since $|T_j|\le\rho^j$, each omitted mode contributes
+at most twice its coefficient bound times $\rho^j$. This proves
+\eqref{eq:cheb}. Furthermore
+\[
+ T'_j((u+u^{-1})/2)=j\sum_{l=0}^{j-1}u^{j-1-2l},
+\]
+so $|T'_j|\le j^2\rho^j$ by the maximum principle. With $q=\rho/3$
+the ratio of $\sum_{j\ge m}j^2q^j$ to $m^2\sum_{j\ge m}q^j$
+is at most $\sum_{l\ge0}(1+l)^2 q^l(1-q)=(1+q)/(1-q)^2<8$.
+This proves \eqref{eq:chebd}.
+
+On noncentral intervals a second lower bound is useful if
+\eqref{eq:cheb} straddles zero. Interpolate
+$\sum_j h_j\cos(jv)$ linearly between neighboring nodes, reflecting
+the nodes at $0,\pi$. The second derivative has magnitude at most
+$\sum j^2 |h_j|$. The two-point interpolation remainder is bounded by
+this number times $(\pi/m)^2/8$, since the product of distances to
+the two endpoints is at most $(\pi/m)^2/4$. Subtract this error and
+$E_m$ from the smallest nodal lower bound. This establishes positivity
+wherever the program uses the second test.
+
+\subsection{Arithmetic and the finite conclusions}\label{s:arithmetic}
+The machine input consists of 35 files. Each decimal string denotes
+an exact rational number. A row of the array \code{residues} gives
+the coefficients of a single power of $t$ for all the poles, beginning
+at power zero. The array \code{cosine} uses the same ordering for $c$.
+All checks use real and complex balls in Arb~\cite{Arb} through
+\code{python-flint} 0.9.0 with 180-bit working precision. We rely on
+the inclusion property of those operations, including polynomial
+and matrix products, elementary functions and series operations.
+Every strict comparison requires separated enclosures. The integer
+tests on scaled interval endpoints use exact integers. No binary
+floating-point value is used as a numerical hypothesis.
+
+The program \code{proof/verify.py} builds \eqref{eq:VW} by combining
+two triples $(B_1,U_1,W_1)$ and $(B_2,U_2,W_2)$ as
+\[
+ (B_1B_2,\ U_1B_2+B_1U_2,\ W_1B_2+B_1W_2)
+\]
+and adds $B$ to the resulting second entry for $V$.
+The entries on an initial leaf are $B_j,a_jd_j(a_j+cy),-a_jd_j$.
+All degrees in $y$ are retained. A leading coefficient dropped because
+it is identically zero on the outer rectangle vanishes throughout
+the parameter domain. The program checks that the sample lengths do
+not exceed the outer lengths.
+The node counts are given in Appendix~\ref{s:table}. The calculation
+uses $\rho=1$ on the 34 outer rows and $\rho=1.1$ on the central row.
+These calculations give the following bounds.
+\begin{enumerate}
+\item Every row satisfies \eqref{eq:finite} for real $|t|\le1$.
+The error bounds are $5\cdot10^{-8}$ on B01--B28,
+$2\cdot10^{-9}$ on B29--B34 and $3\cdot10^{-29}$ on the central row.
+All have $1/2<N<2/3$.
+\item With $u=1+\sum d_j$ the endpoint values of
+$b(t)=\Lambda(t)u(t)^3/3$ enclose the intervals in the table, rounded
+inwards. Positivity of $u$ is checked on the whole interval.
+Continuity supplies every intermediate $b$ even without a derivative
+test on the outer rows.
+\item The outer bounds on $\Lambda$ use interval evaluation on 256
+equal parameter pieces, increased to 2048 on B30 and B31. They are
+rounded upwards in units of $10^{-10}$. Each is strictly below
+$L=1.67498205$ even after adding $300\eps$.
+\end{enumerate}
+
+\subsection{Central estimates}\label{s:geombounds}
+Let $s=\sin p$, $w(z)=\cosh z$ for the central row. We record the
+stronger checks used to construct actual waves. For real $|t|\le1$,
+\begin{equation}\label{eq:geo}
+\begin{gathered}
+ 1.05<k<1.06,\quad N>0.558,\quad b>0.006,\quad P(2.2)>0.47,\\
+ s w\le1/2,\quad s\le25\sinh z,\quad
+ s\ge12z\ \ (0\le z\le0.001),\\
+ s w\ge0.012\ \ (z\ge0.001),\qquad s w\ge0.19\ \ (z\ge0.02).
+\end{gathered}
+\end{equation}
+Here and for the rest of the local construction the spatial argument
+of $P,p$ is $z=kx$.
+To see the tests behind these numbers let $Q_-,Q_+$ be the
+coefficientwise lower and upper polynomials obtained in
+\eqref{eq:cheb}, and use the same convention for $W,B$. Put
+$L_s=0.756$ and $U_s=0.76$, enclosing $S^2$. The first two upper
+bounds for $s$ follow by positivity of the coefficients of
+\[
+ Q_-/4-U_sT(y+1)^2W_+^2,\qquad 625 Q_--U_sW_+^2 .
+\]
+For $(z_0,h)=(0.001,0.012),(0.02,0.19)$ verify positivity of
+$L_s T(y+1)^2 W_-^2-h^2 Q_+$ after replacing $y$ by $y+z_0^2/2$.
+This works because $\cosh z_0-1\ge z_0^2/2$.
+On the first interval $y<0.00000051$ and
+$L_sW_-(0)^2>144 Q_+(0.00000051)$, giving $s\ge12\sinh z$.
+At $y=\cosh(2.2)-1$ the lower bound
+$0.558(\sqrt{Q_-}/B_+)^3$ exceeds $0.47$.
+
+On the complex ellipse $\mathcal E_{1.1}$ the real parts of
+all coefficients of $B,V,W,Q,X$ are positive by \eqref{eq:cheb}.
+The same defect test gives $|D/X|<3\cdot10^{-29}$ there for real
+$y\ge0$. Equations \eqref{eq:cheb} and \eqref{eq:chebd} give
+\begin{equation}\label{eq:rates}
+ |\partial_t\log B|\le0.001,\qquad
+ |\partial_t\log V|,\ |\partial_t\log W|,\ |\partial_t\log Q|
+     \le0.025.
+\end{equation}
+Indeed each derivative coefficient is bounded by the indicated
+multiple of the corresponding real-part lower bound. Sum against
+$y^i\ge0$ before dividing. We also check
+$|c-0.492012|<3\cdot10^{-6}$ and $|c'|<4\cdot10^{-6}$ on
+$|t|\le1.01$, which contains this ellipse.
+

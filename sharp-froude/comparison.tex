@@ -1,0 +1,312 @@
+\section{Two half-line identities}\label{s:flux}
+We use two consequences of positivity. The first prevents $J$ from
+remaining small for too long. The second controls the cost of separating
+two terminal values. Pairings and integrals without limits in this
+section are over $(0,\infty)$ unless the full line is indicated.
+
+\subsection{A lower bound that survives stagnation}
+Consider an odd angle $p$, positive and less than $\pi/2$ on the right,
+and a continuous even function $P$ satisfying on the right
+\begin{equation}\label{eq:trial}
+ 3\C p=(\log P)',\qquad P'=(1+e)\sin p,\qquad
+ |e|\le\eps\le 10^{-3},\qquad 3Pp'\le\cos p .
+\end{equation}
+Here and below we reuse $p$ for an angle once the physical height
+coordinates have been left behind. Assume smoothness and $P>0$ on the open half-line,
+$P(0)\ge0$, $P(\infty)\le 2/3$, and $p(\infty)=0$.
+These hypotheses include the physical pair $(\theta,J)$ with $e=0$.
+They imply $p\in L^1\cap L^2$ by the sine bound.
+\begin{lemma}\label{le:picone}
+For every pair in \eqref{eq:trial},
+\begin{equation}\label{eq:lower}
+ P(x)\ge\frac{0.21 x}{x+\pi}\qquad(x>0).
+\end{equation}
+The strip equation holds distributionally across the origin with
+$(\log P)'$ interpreted as a distributional derivative.
+\end{lemma}
+\begin{proof}
+The cosine series of $\cosh(\xi u)$ on $0\le u\le1$ has constant
+term $\sinh(\xi)/\xi$ and $n$th coefficient
+$2(-1)^n\xi\sinh(\xi)/(\xi^2+n^2\pi^2)$, by two integrations.
+Evaluating at one gives
+\[
+ m(\xi)=1+2\sum_{n\ge1}\frac{\xi^2}{\xi^2+n^2\pi^2},\qquad
+ 1\le m(\xi)\le1+|\xi|.
+\]
+The upper bound uses $2u\le e^{2u}-1$ for $u\ge0$.
+For $a=n\pi$ the summand is $I-K_a*$ with
+$K_a(t)=(a/2)e^{-a|t|}$. On odd functions the convolution has kernel
+$k_a(x,y)=K_a(x-y)-K_a(x+y)\ge0$.
+For smooth $f$ of compact support inside the half-line, subtraction
+of the forms for $f$ and for the pair $p,f^2/p$ cancels the identity
+terms. The difference for one summand is
+\[
+ \frac12\iint k_a(x,y)p(x)p(y)
+ \left(\frac{f(x)}{p(x)}-\frac{f(y)}{p(y)}\right)^2\dd x\dd y\ge0.
+\]
+The compact tests have smooth odd extensions, so the partial sums
+converge on them in $L^2$ by the multiplier bound. Pairing the second
+test with $p\in L^2$ is therefore allowed without a finite energy
+assumption on $p$ at zero. Summation yields
+\[
+ \langle f,\C f\rangle\ge
+ \int\frac{(1+e)\sin p}{3Pp}f^2 .
+\]
+For support in $(0,x)$ the integrand coefficient is at least
+$0.999(2/\pi)/(3P(x))>0.21/P(x)$. Keep just this constant before
+approximating the zero-extended $\sin(\pi t/x)$ on $(0,x)$ by compact
+tests in $H^1_0(0,x)$. By Plancherel and Cauchy--Schwarz the quotient
+of the left side is at most $1+\norm{f'}_2/\norm f_2=1+\pi/x$.
+This proves \eqref{eq:lower}.
+
+It follows that $\log P$ is locally square integrable even if $P(0)=0$.
+Both $3\C p$ and $(\log P)'$ are locally in $H^{-1}$.
+Their difference is odd and supported at zero. To show it vanishes,
+it suffices to test against a smooth compactly supported odd function
+$\varphi$. Delete $|x|\le\delta$ with an even cutoff that is one
+outside $|x|<2\delta$ and has derivative bounded by $2/\delta$.
+The deleted part has $H^1$ norm $O(\sqrt\delta)$ because
+$|\varphi(x)|\le |x|\norm{\varphi'}_\infty$. Each truncated test
+pairs to zero. Passing to the limit proves the assertion.
+\end{proof}
+
+\subsection{The primitive flux}
+For $v\in L^1\cap L^2$ real on the half-line let
+$H(x)=\int_0^x v$, $h=H(\infty)$ and
+\[
+ S(v)=\sum_{n\ge1}\left(\int_0^\infty e^{-n\pi x}v(x)\dd x\right)^2 .
+\]
+\begin{lemma}\label{le:flux}
+Suppose $3\C v=U'$ on the line with $v$ extended oddly and $U$
+even, locally square integrable, bounded outside a neighborhood of zero,
+and tending to $U_\infty$ on the right. Then
+\begin{equation}\label{eq:flux}
+             \frac32 h^2+3S(v)=hU_\infty-\int vU .
+\end{equation}
+In particular $2\int vU\le U_\infty^2/3$.
+\end{lemma}
+\begin{proof}
+Take a smooth cutoff $\chi$ equal to one up to one, zero beyond two,
+and between zero and one. Pair $\C v$ with the odd extension of
+$\chi(x/R)H(x)$, dividing the full-line pairing by two. The test
+belongs to $H^1$ because $H(0)=0$. The identity part tends to $h^2/2$.
+For the remainder $m-1\le|\xi|$, Plancherel bounds the absolute
+pairing, with the primitive of another input $w$, by
+\[
+ \norm v_2\left(\norm w_2+R^{-1/2}\norm{\chi'}_2\norm w_1\right).
+\]
+The identity part is bounded by $\norm v_1\norm w_1$.
+These estimates are uniform for $R\ge1$. The kernel of $S$ is
+\[
+ \frac1{e^{\pi(x+y)}-1}\le\frac1{\pi(x+y)},\qquad
+ \int_0^\infty\frac{y^{-1/2}}{\pi(x+y)}\dd y=x^{-1/2}.
+\]
+Weighted Cauchy--Schwarz in the double integral (Schur's test) gives
+$S(v)\le\norm v_2^2$, also for the sum with $|v|$. It suffices by
+density to evaluate the limit for smooth inputs of compact support
+away from zero.
+
+For this smooth input and $a=n\pi$ solve $-D''+a^2D=H$ on the half-line using the bounded
+Neumann solution. Its kernel is
+$(e^{-a|x-y|}+e^{-a(x+y)})/(2a)$. Thus $D'$ is the Dirichlet
+resolvent of $v$, $D'(\infty)=D''(\infty)=0$ and
+$D''(0)=a^2D(0)=\int e^{-ax}v(x)\dd x$ by integration by parts.
+The contribution of one summand before its factor two is
+\[
+ \int H(v-a^2D')=-\int HD'''=\int(-D'''+a^2D')D''
+                 =\tfrac12 D''(0)^2 .
+\]
+Here the nonzero constant $H(\infty)$ is retained. The passage through
+the infinite series is uniform in $R$ for this smooth input. Indeed
+$\norm{v-K_a*v}_1\le a^{-2}\norm{v''}_1$ on the full line, by writing
+the difference as $-a^{-2}K_a*v''$, and the primitive is bounded.
+The limiting pairing is therefore $h^2/2+S(v)$ for every stated input.
+
+Finally integrate $U'$ against the compact test. The term with $v$
+converges by local Cauchy--Schwarz and tail integrability. The term
+with the cutoff derivative tends to $hU_\infty$ because
+$\int\chi'=-1$ and $HU$ converges uniformly on the moving annulus.
+This proves \eqref{eq:flux}. Completing the square in $h$ gives
+the inequality.
+\end{proof}
+
+\section{A comparison at the smaller cumulative value}\label{s:compare}
+
+Suppose $(\theta,J)$ is physical and $(p,P)$ satisfies
+\eqref{eq:trial}. Set $M=J(\infty)$, $N=P(\infty)$,
+$\ell=\log(J/P)$, $v=\theta-p$. Lemmas~\ref{le:picone} and
+\ref{le:flux} apply even if precisely one crest value vanishes.
+In particular,
+\begin{equation}\label{eq:one}
+ 2\int_0^\infty v\ell\dd x\le \tfrac13\log^2(M/N).
+\end{equation}
+Our task is to get a lower bound on the same integral. A useful way
+to find it is to freeze the smaller cumulative value and integrate
+the logarithm in the larger one. Figure~\ref{fig:cost} illustrates why
+the same choice of order works for the tangent and for the integral.
+\input{tangent}
+
+\subsection{The two orders give one function}
+Write $m=\min(J,P)$, $l=\max(J,P)$, $r=l/m$, $z=\log r=|\ell|$ and
+\[
+ D=l\log(l/m)-l+m=m(r\log r-r+1).
+\]
+For either order, differentiation gives
+\begin{equation}\label{eq:entropy}
+ \ell(J'-P')=D'+(r-1-\log r)m'.
+\end{equation}
+For example when $J\ge P$, $D'=\ell J'-(r-1)P'$.
+When $J<P$ exchanging the two functions changes both signs on the left
+of \eqref{eq:entropy}.
+
+The reason for this choice of $D$ is now visible. Integration in the
+larger variable has left a multiple of $m'$, the derivative of the
+smaller one. We must arrange that the cost of varying the tangent
+also involves $m'$.
+
+Let $\beta$ be the angle belonging to $m$. For a comparison with
+$p\le\pi/4$ put $w=\min(\sec\beta,5)$. For two actual regular
+waves take $w=\sec\beta$ without a cap. In the latter case each
+angle stays strictly below $\pi/2$ by continuity, zero angle at the
+crest and decay. Concavity of sine gives
+\begin{equation}\label{eq:tangent}
+        v\ell\ge w\ell(\sin\theta-\sin p)
+                   = w\ell(J'-P'+e\sin p).
+\end{equation}
+Indeed for $J\ge P$ the tangent at $p$ bounds $\sin\theta$
+from above. For $J<P$ use the tangent at $\theta$ and reverse the
+inequality on multiplying by $\ell<0$. In the capped case the only
+possible change is at $J<P$ and $\cos\theta<1/5$. Then $\theta>p$
+and the ratio $(\theta-p)/(\sin\theta-\sin p)$ is at most
+$(\pi/4)/(1-\sin(\pi/4))<5$. This follows by moving both arguments
+to their upper bounds in the average of the decreasing cosine.
+Hence $v\le5(\sin\theta-\sin p)$, as required.
+
+The pressure inequality controls the cost of differentiating $w$.
+Where uncapped, $w'/w=\tan\beta\,\beta'\le\sin\beta/(3m)$.
+On the cap the derivative is zero. In either case
+$mw'\le0.34\,w m'$ because $m'\ge0.999\sin\beta$.
+Combining \eqref{eq:entropy} and \eqref{eq:tangent} gives
+\begin{equation}\label{eq:key}
+ v\ell\ge (wD)' + 0.1\,\ell^2 m' +w\ell e\sin p
+            \qquad (1\le r\le22).
+\end{equation}
+To check the coefficient, subtract $0.1z^2$ from
+$e^z-1-z-0.34(ze^z-e^z+1)$. The result $f$ satisfies
+$f(0)=f'(0)=0$ and $f''(z)=e^z(0.66-0.34z)-0.2$.
+Its second derivative first increases and then decreases, beginning
+positive. Thus $f'$ can change from positive to negative at most once.
+The minimum is at an endpoint, and $f(\log22)>0$ by
+$3.09<\log22<3.10$. These logarithmic bounds follow for example by
+summing the exponential series through degree 18 with the remaining
+tail bounded by a geometric series of ratio $3.1/20$.
+
+At a crossing the chosen angle can jump. The product $wD$ is still
+locally absolutely continuous. On a compact subinterval of $x>0$
+it is given by two Lipschitz functions, each zero on $J=P$.
+For points in different pieces split at a zero between them.
+This gives a common Lipschitz bound, even with infinitely many
+crossings. On the zero set the derivative of the product vanishes
+almost everywhere. Thus \eqref{eq:key} can be integrated as written.
+
+\subsection{The ratio bound}
+For common initial value $b$, \eqref{eq:lower} and the derivative
+bounds put both cumulatives between
+\[
+ \max\{b,0.21x/(x+22/7)\},\qquad
+ \min\{2/3,b+1.001x\}.
+\]
+For $b\ge1/33$ the ratio is at most 22 since $(2/3)/(1/33)=22$. Otherwise put $A=22/7$,
+$S=1.001$, $U=2/3$. The transition points
+$x_b=Ab/(0.21-b)$ and $x_s=(U-b)/S$ satisfy $x_b<x_s$,
+as is seen by checking $b=1/33$. The quotient increases before
+$x_b$ and decreases after $x_s$. In between it is
+$(b+SA+Sx+Ab/x)/0.21$, a convex function.
+At the transitions its values are
+\[
+ 1+\frac{SA}{0.21-b},\qquad
+ \frac{U}{0.21}\left(1+\frac{SA}{U-b}\right).
+\]
+Both are less than 22 even at $b=1/33$. The case $b=0$
+follows by taking the limit at fixed $x>0$.
+
+We shall also use $0\le J(0)\le P(0)=b_0$ and
+$x\ge x_0=20b_0$. Then $l\le\min(U,1.051x)$ and
+$m\ge0.21x/(x+A)$, whence $r\le(U+1.051A)/0.21<22$.
+
+\begin{prop}[Uniqueness at a regular crest]\label{pr:unique}
+Two regular waves with $F>1$ and the same $b$ agree up to translation.
+\end{prop}
+\begin{proof}
+Use \eqref{eq:key} without the cap, with $e=0$. The initial $D$
+vanishes and $w\to1$ at infinity. Since
+$ze^z-e^z+1=\int_0^z u e^u\dd u\ge z^2/2$ for $z\ge0$,
+\[
+ 2D(\infty)\ge\min(M,N)\log^2(M/N).
+\]
+Both masses exceed $1/3$. Combining with \eqref{eq:one} forces
+$\int\ell^2m'=0$. Both derivatives are positive, so $J=P$
+and $\theta=p$. The bounded imaginary part of $\log Z'$ determines
+it throughout the strip up to a real constant fixed by the end limit.
+Integrating $Z'$ leaves only horizontal translation, and the
+streamline coordinate determines the velocity.
+\end{proof}
+
+\subsection{Quantitative comparison and the first interval}
+\begin{prop}\label{pr:compare}
+Suppose $p\le\pi/4$ in \eqref{eq:trial} and $1/2\le N\le2/3$.
+If $J(0)=P(0)>0$, then
+\[
+                  \la\le3N+300\eps .
+\]
+If $0\le J(0)\le P(0)=b_0$, $0<b_0\le1.5\cdot10^{-11}$ and
+$\eps\le5\cdot10^{-8}$, then $\la<3N+0.001$.
+\end{prop}
+\begin{proof}
+It suffices to treat $M\ge N$. Start at $x_0=0$ for a common
+positive crest value and at $x_0=20b_0$ otherwise. Put
+$E=\int_{x_0}^\infty\ell^2 m'\dd x$. To estimate the error term in
+\eqref{eq:key}, we need the measure $P'\dd x$ in place of
+$m'\dd x$. Where $J<P$ set
+\[
+ A_1=J\int_1^{P/J}\log^2 t\dd t
+     =P(z^2-2z+2)-2J ,
+\]
+and put $A_1=0$ elsewhere. It is nonnegative and tends to zero
+because $M\ge N$. On $J<P$ its derivative is
+$z^2 P'-2(rz-r+1)J'$. Since
+$2(rz-r+1)=2\int_0^z t e^t\dd t\le r z^2$,
+integration gives
+\[
+ \int_{x_0}^\infty \ell^2 P'\dd x\le22 E .
+\]
+The starting term $-A_1(x_0)$ is nonpositive. This change of measure
+is necessary when $J'$ is small. Consequently
+\[
+ \left|\int_{x_0}^\infty w\ell e\sin p\dd x\right|
+ \le \frac{5\eps}{0.999}\sqrt{22 E\,N}
+ \le20\eps\sqrt E .
+\]
+Completing the square shows $0.1 E-20\eps\sqrt E\ge-1000\eps^2$.
+
+For the unequal start, $x_0\le3\cdot10^{-10}$. On $0<x\le x_0$
+we have $m>0.06x$ and $l<1.06x_0$. Hence
+$|\ell|\le\log(18x_0/x)$ and
+$\int_0^{x_0}|v\ell|\le(\pi/2)(1+\log18)x_0<7x_0$.
+Also $wD(x_0)\le5(1.06x_0)\log22<17x_0$.
+The two costs vanish for a common start. In both cases,
+\[
+ 2\int_0^\infty v\ell\dd x\ge
+ 2D(\infty)-60x_0-2000\eps^2 .
+\]
+Subtract \eqref{eq:one}. The terminal lower bound in the preceding
+proof and $N\ge1/2$ leave at least $\log^2(M/N)/6$.
+Since $3(M-N)\le3M\log(M/N)\le2\log(M/N)$,
+\begin{equation}\label{eq:finalcomp}
+ (3M-3N)^2\le24(60x_0+2000\eps^2).
+\end{equation}
+Substitution gives both assertions. In particular the case $J(0)=0$
+has been compared directly, without an approximation hypothesis on
+the physical wave.
+\end{proof}
+

@@ -1,0 +1,40 @@
+\input{profile}
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small,>=Stealth]
+ \begin{scope}[x=.75cm,y=1.65cm]
+  \node[anchor=west,font=\sffamily\small\bfseries,text=deep] at (-5.5,2.38) {Surface at maximum speed};
+  \fill[sea!8] (-5,0) -- plot coordinates {\surfacepoints} -- (5,0) -- cycle;
+  \draw[rulegray,dashed] (-5,1) -- (5,1);
+  \draw[rulegray,densely dotted] (0,0) -- (0,1.79591);
+  \draw[sea,line width=1.1pt,line join=round] plot coordinates {\surfacepoints};
+  \fill[deep] (0,1.79591) circle (1.6pt);
+  \node[above] at (0,1.82) {$\eta(0)\simeq 1.79591$};
+  \draw[deep] (-5,0) -- (5,0);
+  \foreach \x in {-5,0,5}{
+   \draw[deep] (\x,0)--++(0,-.05) node[below] {$\x$};}
+  \node[below] at (2.5,-.05) {$X$};
+  \node[left] at (-5,1) {$1$};
+  \node[left] at (-5,1.7) {$Y$};
+  \node[above,deep] at (-3.3,0) {\footnotesize bed};
+ \end{scope}
+ \begin{scope}[shift={(7.1,3.05)},x=2.35cm,y=.75cm]
+  \node[anchor=west,font=\sffamily\small\bfseries,text=deep] at (-1.23,1.16) {Local change in $F^2$};
+  \foreach \y in {-4,-2,0}{
+    \draw[rulegray!75] (-1,\y) node[left,text=black] {$\y$} -- (1,\y);}
+  \draw[rulegray,densely dotted] (0,0) -- (0,-4);
+  \draw[deep] (-1,-4) -- (1,-4);
+  \foreach \x in {-1,0,1}{\draw[deep] (\x,-4)--++(0,-.11) node[below] {$\x$};}
+  \node[below] at (.5,-4.11) {$t$};
+  \draw[sea,line width=1.1pt,line join=round] plot coordinates {\speedpoints};
+  \fill[deep] (0,0) circle (1.6pt);
+  \node[above] at (0,.07) {$10^6(\lambda(t)-\lambda_c)$};
+ \end{scope}
+\end{tikzpicture}
+\caption{The crest and the speed maximum. The left panel uses physical
+coordinates with the vertical scale enlarged. The right panel shows
+the small change in speed square across the central interval in
+Section~\ref{s:true}. Both plots use the rational approximation from
+Section~\ref{s:rational} for illustration.}
+\label{fig:wave}
+\end{figure}

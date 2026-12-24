@@ -1,0 +1,69 @@
+\section{Global comparison}\label{s:finish}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+Take the actual wave constructed in Section~\ref{s:true} at $t_c$.
+Its speed square exceeds $L=1.67498205$. Every competitor with
+$\la\ge L$ therefore has $F>1$ and by \eqref{eq:axis} lies in
+$0\le b<0.048$. The argument that follows uses the given physical
+wave itself to select an interval.
+
+First take $0\le b\le1.5\cdot10^{-11}$. If $b\le b_0$ where
+$b_0$ is the left endpoint value of B01, use the unequal-start
+estimate with that endpoint. Otherwise the intermediate value
+theorem on B01 supplies a comparison at exactly $b$.
+As $b_0<1.5\cdot10^{-11}$ and the B01 upper bound is below
+$1.66641$, both cases give $\la<1.66741<L$.
+This argument applies in particular to every extreme wave with $F>1$,
+without the competitor threshold. The other extreme waves have
+$F\le1$. Since $1.66741<1.2923^2$, the extreme assertion follows.
+
+The closed intervals in Appendix~\ref{s:table} cover
+$[1.5\cdot10^{-11},0.048]$. Indeed their endpoints, with the
+same integer scale throughout, satisfy
+\[
+       a_i<a_{i+1}\le b_i<b_{i+1}
+\]
+for every consecutive pair $[a_i,b_i],[a_{i+1},b_{i+1}]$.
+Their first left endpoint is below the required start, and their
+last right endpoint is above the required end. In any outer row
+the comparison function at the competitor's exact $b$ gives
+$\la\le\Lambda+300\eps<L$ by Proposition~\ref{pr:compare}.
+Thus every competitor still under consideration belongs to the
+central interval. There is a real $t$ with the same $b$ by
+\eqref{eq:scalar} and the endpoint inclusion. Proposition~\ref{pr:unique}
+identifies the wave with the one constructed at $t$. Strict concavity
+now gives $\la\le\lambda(t_c)$, with equality only at $t_c$.
+This proves the bound, its attainment and uniqueness up to translation.
+\end{proof}
+
+\input{continuation}
+
+\appendix
+\clearpage
+\section{The exact cover and its reproduction}\label{s:table}
+The first two integer columns after the row name are the number of
+poles and the number of interpolation nodes. Divide the two endpoint
+columns by $10^{16}$ and the last column by $10^{10}$.
+The final column bounds the comparison value $\Lambda$ before
+adding $300\eps$. The central row uses the actual solution and
+\eqref{eq:errors}. All intervals are closed.
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.035}
+\begin{tabular}{@{}lrr rrr@{}}
+\toprule
+Row & $n$ & $m$ & $10^{16}a_i$ & $10^{16}b_i$ & $10^{10}\Lambda_{\rm up}$\\
+\midrule
+\input{cover}
+\end{tabular}
+\end{center}
+\noindent From the source directory run
+\code{python proof/verify.py -{}-jobs 4}.
+The program reads the coefficient files, carries out the continuous
+bounds and the scalar tests, checks the cover, and writes the table as
+CSV. The file \code{proof/bounds.csv} contains the results.
+The argument uses no precomputed matrix inverse or quadrature table.
+
+\input{references}

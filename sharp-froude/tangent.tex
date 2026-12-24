@@ -1,0 +1,34 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small,>=Stealth]
+ \begin{scope}[x=3.45cm,y=2.8cm]
+ \node[anchor=west,text=deep,font=\sffamily\small\bfseries] at (-.12,1.39) {The tangent when $J>P$};
+ \draw[deep,->] (0,0) -- (1.68,0) node[right] {$u$};
+ \draw[deep,->] (0,0) -- (0,1.22);
+ \draw[rulegray,dashed] (.48,0)node[below,text=black]{$p$}--(.48,.46178);
+ \draw[rulegray,dashed] (1.26,0)node[below,text=black]{$\theta$}--(1.26,.95209);
+ \draw[sea,line width=1.1pt,domain=0:1.57,samples=60] plot (\x,{sin(\x r)});
+ \draw[deep,line width=.8pt,domain=.10:1.34] plot(\x,{.46178+.886995*(\x-.48)});
+ \draw[deep,{Stealth[length=1.4mm]}-{Stealth[length=1.4mm]}] (1.26,.95209)--(1.26,1.15364);
+ \fill[deep] (.48,.46178) circle(1.6pt);
+ \node[sea,below] at (.95,.76) {$\sin u$};
+ \node[deep,above left] at (.93,.86) {tangent};
+ \end{scope}
+ \begin{scope}[shift={(7.5,0)},x=1.82cm,y=2.5cm]
+ \node[anchor=west,text=deep,font=\sffamily\small\bfseries] at (-.18,1.555) {The cost of separation};
+ \fill[sea!14] (.78,0) -- plot[domain=.78:2.58,samples=50](\x,{ln(\x/.78)})--(2.58,0)--cycle;
+ \draw[deep,->](0,0)--(3.38,0)node[right]{$u$};
+ \draw[deep,->](0,0)--(0,1.4);
+ \draw[sea,line width=1.1pt,domain=.64:3.02,samples=60] plot (\x,{ln(\x/.78)});
+ \draw[deep,densely dashed] (2.58,0)node[below]{$l$}--(2.58,1.1963);
+ \node[below] at (.78,-.01){$m$};
+ \node[sea] at (1.24,1.13){$\log(u/m)$};
+ \node[deep] at (1.95,.43){$D$};
+ \end{scope}
+\end{tikzpicture}
+\caption{For $J>P$ the tangent at $p$ bounds $\sin\theta$ from
+above. Reversing the order reverses the sign of the logarithm and
+moves the tangent to $\theta$. In both cases the shaded area is
+$\int_m^l \log(u/m)\dd u$. It vanishes at every crossing.}
+\label{fig:cost}
+\end{figure}
