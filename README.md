@@ -46,3 +46,7 @@ checks, not to the rational comparison itself. Hashes identify the evidence
 that was used; they do not establish mathematical correctness.
 
 ChatGPT assisted with the derivation and manuscript.
+
+## Lean verification checkpoint — 24 December 2026
+
+[Source and reproduction instructions](lean-intermediate/2026-12-24/README.md). This is an explicitly incomplete intermediate formalization; it does not certify the complete theorem. The original manuscript and numerical materials are unchanged.
