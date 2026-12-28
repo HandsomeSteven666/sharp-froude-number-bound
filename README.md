@@ -32,3 +32,7 @@ Use `make cross-check JOBS=4` to repeat the calculation at 256-bit precision wit
 - [Chinese manuscript](froude_sharp_bound_2026-12-09.md) and [symmetry supplement](independent_extreme_symmetry_supplement.md)
 - [Certificate bundle](../../releases), [interval cover](froude_sharp_cover_2026-12-09.csv), [aggregation](final_sharp_bound_certificate.json) and [reproduction instructions](https://github.com/HandsomeSteven666/sharp-froude-number-bound/blob/dac1e7398f30a682ddcec2ce9b6bfc9711b54cc3/README.md#replaying-the-supplied-evidence)
 - [Partial Lean formalization](lean-intermediate/2026-12-24/README.md)
+
+## Lean checkpoint — 28 December 2026
+
+[Second-candidate Cartesian observation 190 source-only checkpoint](lean-intermediate/2026-12-28/cartesian-190-cell-certificate/README.md). All 799 original correction and deep-cell numerical pairs at this point have been checked; the final literal-cache aggregation and weighted residual gate are not yet kernel-certified. The global sharp-bound theorem remains unfinished in Lean. Earlier materials are unchanged.

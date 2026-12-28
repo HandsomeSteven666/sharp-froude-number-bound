@@ -1,0 +1,482 @@
+{
+  "toolchain": "Lean 4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "previous_commit": "ab6483529cf544cfd55859220847b5e44b8d5555",
+  "previous_source_count": 3261,
+  "new_source_count": 91,
+  "cumulative_source_count": 3352,
+  "source_hashes": {
+    "SecondAdaptiveObs190Group756": {
+      "sha256": "ae2a0ed22e6f42208b44759801f5ce2aaac23ac186b0017994a5e07bccdea085",
+      "volume": "froude-lean-increment-2026-12-28-part01.zip",
+      "member": "SecondAdaptiveObs190Group756.lean"
+    },
+    "SecondAdaptiveObs190Group764": {
+      "sha256": "11fb264c867353f1c09820b904822467f5db7750e3f456dfe5764b20d974cc2e",
+      "volume": "froude-lean-increment-2026-12-28-part01.zip",
+      "member": "SecondAdaptiveObs190Group764.lean"
+    },
+    "SecondAdaptivePhysical190Numerical": {
+      "sha256": "57ba1606140631c718afd2bc2e8df0afa62e6103149e07c455504ce3736acbde",
+      "volume": "froude-lean-increment-2026-12-28-part01.zip",
+      "member": "SecondAdaptivePhysical190Numerical.lean"
+    },
+    "SecondAdaptiveStandaloneExactRawVectors772": {
+      "sha256": "4d411e38ccc0c9d67ec6ccf1a4bc36121ac4605221052ee598bfb932b5722dea",
+      "volume": "froude-lean-increment-2026-12-28-part01.zip",
+      "member": "SecondAdaptiveStandaloneExactRawVectors772.lean"
+    },
+    "SecondAdaptiveStandaloneRaw780": {
+      "sha256": "ba07ef414ca48c12bbb0fb14c1e5f56111fa0a93ba49b572013a045b6d387efd",
+      "volume": "froude-lean-increment-2026-12-28-part01.zip",
+      "member": "SecondAdaptiveStandaloneRaw780.lean"
+    },
+    "SecondAdaptiveStandaloneRaw788First64": {
+      "sha256": "460239fa17418779e481b20483df482a1c818024a43dc6e9c377065bde1b1fab",
+      "volume": "froude-lean-increment-2026-12-28-part02.zip",
+      "member": "SecondAdaptiveStandaloneRaw788First64.lean"
+    },
+    "SecondAdaptiveStandaloneScalar772": {
+      "sha256": "b33eebe0178dd6d5da1c2315df655c41d028899d6635162604a175301b11f440",
+      "volume": "froude-lean-increment-2026-12-28-part02.zip",
+      "member": "SecondAdaptiveStandaloneScalar772.lean"
+    },
+    "SecondAdaptiveStandaloneTransport772": {
+      "sha256": "1bbdd5c68ee2d9fc607b157892bdf2ab10f4ae7714f437a95462beac278b78f2",
+      "volume": "froude-lean-increment-2026-12-28-part02.zip",
+      "member": "SecondAdaptiveStandaloneTransport772.lean"
+    },
+    "SecondAdaptiveStandaloneTransport780": {
+      "sha256": "715795cbfbffcc2378c8273c03c1fa05e53b502512e1583e7ac0dbe3a9996558",
+      "volume": "froude-lean-increment-2026-12-28-part02.zip",
+      "member": "SecondAdaptiveStandaloneTransport780.lean"
+    },
+    "StandaloneDrop788": {
+      "sha256": "41431c717d547e7e7c39ac84018d49d4c5ed634bc39f0722d48ecdef85cc8ad2",
+      "volume": "froude-lean-increment-2026-12-28-part02.zip",
+      "member": "StandaloneDrop788.lean"
+    },
+    "StandaloneFinal796": {
+      "sha256": "d63894fe2a1611d2a0b63fdbb870db9fe9a6a80c41755b5628c84d0db6d3c163",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "StandaloneFinal796.lean"
+    },
+    "SecondAdaptiveOriginalGroup772": {
+      "sha256": "9d87d433ec02ddf1fa1fef01c6194236e52a0c049f6a065f2145620a3e73b428",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginalGroup772.lean"
+    },
+    "SecondAdaptiveOriginalGroup780": {
+      "sha256": "ee6a78053f39e7f39965f4d88b4097ef24b94e6beac1a0addcfc27552fdd80eb",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginalGroup780.lean"
+    },
+    "SecondAdaptiveOriginal788First64": {
+      "sha256": "f2619d595ed7ccd2d402e766d1f5f4f3ac9a581e1d23f06c1490adcd67c12b55",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal788First64.lean"
+    },
+    "SecondAdaptiveOriginal788Drop64": {
+      "sha256": "3584fcec4da94eb81188ae7477cf15037b39161fdca70fc78882ae0f587fe60b",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal788Drop64.lean"
+    },
+    "SecondAdaptiveOriginal796": {
+      "sha256": "ebb94cde34899715831e8507654f70fccb94f3c589b29f8f2d0bcf93326c213e",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal796.lean"
+    },
+    "SecondAdaptiveOriginal788Assembly": {
+      "sha256": "88eb1770de3547ac2060fafce5f1249e22e48401ff270732d030bda987b3f346",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal788Assembly.lean"
+    },
+    "SecondAdaptiveOriginal190Complete": {
+      "sha256": "ae6d0454813b8530924f20402cb43dded3974dab878ff9b5df93a71180992455",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Complete.lean"
+    },
+    "SecondAdaptiveOriginal190Residual": {
+      "sha256": "442a53ff79c6faec378cfa9c3f7234563422a836c8f1cd64d5dade28e592b82e",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Residual.lean"
+    },
+    "SecondAdaptiveOriginal190Angle": {
+      "sha256": "cd4bfb69ec3885f15ab00a7051ebde17830d54b33f0a8df885de5e84d04d44cf",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Angle.lean"
+    },
+    "SecondAdaptiveOriginal190CentralDeep": {
+      "sha256": "5b179de216ca422c6ab2e313d15d46d83029f32fdab9b584f6d18dd2d67fb3fe",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190CentralDeep.lean"
+    },
+    "SecondAdaptiveOriginal190FlexibleDeep": {
+      "sha256": "15d59ad6f2d8054b68d6793138ec957642ab5a3b5a65532ab959353364bca059",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190FlexibleDeep.lean"
+    },
+    "SecondAdaptiveOriginal190Cell718": {
+      "sha256": "9ba89eb4398f6e662c96892401fe499d9eca8ea3c98df9409a8f8e929014065a",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Cell718.lean"
+    },
+    "SecondAdaptiveOriginal190FlexibleFar": {
+      "sha256": "34ec07e4bb52c4ae501dbde42a4f9849e08a7060170a76a92ac159209be4411d",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190FlexibleFar.lean"
+    },
+    "SecondAdaptiveOriginal190Endpoint": {
+      "sha256": "55e1a5f92eae71e12be5e93d68c0d1b2cbedb769a5ceb538007eb8627a603ace",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Endpoint.lean"
+    },
+    "SecondAdaptiveOriginal190AllDeep": {
+      "sha256": "06a846c7b475bd9af4c302da6913e9dc41d4fc3200cd92094512a85d2843ac65",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AllDeep.lean"
+    },
+    "SecondAdaptiveOriginal190CoeffCache": {
+      "sha256": "5ba3bd75be4113705c1c51c166e7ce7c0089613da95c47955f32cae32a53326c",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190CoeffCache.lean"
+    },
+    "SecondAdaptiveOriginal190CachedAssembly": {
+      "sha256": "eff73580f8be39c8153d60b5ab9c03d2ac4ed4a3b0f432a8186acb1094120090",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190CachedAssembly.lean"
+    },
+    "SecondAdaptiveOriginal190Group0": {
+      "sha256": "d6ec5ba47efe1116f8fbf24797ff7208f579798810541722a9161eb683a019f8",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group0.lean"
+    },
+    "SecondAdaptiveOriginal190NearFuel": {
+      "sha256": "f3e3fe81633d8be4995e6dd6fed2764c50b66f6adf80c52b8937d5d0e776eb15",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190NearFuel.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasSourceCache": {
+      "sha256": "080dc7f597dfeab66dd4e3ac910288f2fdfac85af7e6ca404140689477d07aa5",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasSourceCache.lean"
+    },
+    "SecondAdaptiveOriginal190Group400": {
+      "sha256": "3d816080889cd4fe5e5fc4ce47d8b929f107e7230eae2a9797b407ca2118ee7c",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group400.lean"
+    },
+    "SecondAdaptiveOriginal190Group416": {
+      "sha256": "630c74433295664aeccd09e6f4e73f519fb1c99f367ef9546b32d2512d111728",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group416.lean"
+    },
+    "SecondAdaptiveOriginal190Group432": {
+      "sha256": "ed26dc051b8d12bbfc11ff3cf9bc7fe39e9fbe84826e052cc9f57d59ce4546a6",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group432.lean"
+    },
+    "SecondAdaptiveOriginal190Group448": {
+      "sha256": "eebe1ca80931154048f91820ea0eba50cc09cb3a5ff07d3ea4e4edb3cedd3cf7",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group448.lean"
+    },
+    "SecondAdaptiveOriginal190Group464": {
+      "sha256": "61ddd2b85d0b460ce29a1ab5a35cc835dfae0eba02ef10128b03728bdc3cc2fa",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group464.lean"
+    },
+    "SecondAdaptiveOriginal190Group480": {
+      "sha256": "395ca61aa7d058b3f7ea42922a497713363108b592a829a5a9712654097896e9",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group480.lean"
+    },
+    "SecondAdaptiveOriginal190Group496": {
+      "sha256": "cb97c68303905f5f2e245d8b6728cf37387f9ece80ba80b51a7da0ab73ec7cb5",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group496.lean"
+    },
+    "SecondAdaptiveOriginal190Group512": {
+      "sha256": "eac756af5aba4644733562e6e0728713d040111e983938e2490408cde5533f47",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group512.lean"
+    },
+    "SecondAdaptiveOriginal190Group528": {
+      "sha256": "46e5457354ca99a62706e551358a7e56e925ce34e976ec4e4c4c6757f10c9e73",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group528.lean"
+    },
+    "SecondAdaptiveOriginal190Group544": {
+      "sha256": "899e631889727e40413b342aa91ef23f7a77a9e86bc0bd857c28c2ded0b3bcb5",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group544.lean"
+    },
+    "SecondAdaptiveOriginal190Group560": {
+      "sha256": "05b9f47dc02867ce1a2bb139397b6331c706ab72dc2a752f57bc480fcf10e022",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group560.lean"
+    },
+    "SecondAdaptiveOriginal190Group576": {
+      "sha256": "78f5fd114888db37c5abe6a7ac30e59b50f565022cb85c538750b694d01fccd1",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group576.lean"
+    },
+    "SecondAdaptiveOriginal190Group592": {
+      "sha256": "6f9de83cc839d1dafdf3f5ae0cd925acea50d809adf92264d76644657161e5d0",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group592.lean"
+    },
+    "SecondAdaptiveOriginal190Group608": {
+      "sha256": "c2f672a6f9f84b63c4a7a570c720eef49bf9449f14fe37ac3d86931ae3767086",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group608.lean"
+    },
+    "SecondAdaptiveOriginal190Group624": {
+      "sha256": "16360d1e53f93d79963e125e06f9c94751679d4e5f6fe114d86339b01ac786c0",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group624.lean"
+    },
+    "SecondAdaptiveOriginal190Group640": {
+      "sha256": "e3ab706502f81d8717601b536c150fbddc059366f1da1729d2848275af320fbb",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group640.lean"
+    },
+    "SecondAdaptiveOriginal190Group656": {
+      "sha256": "4c829695eb6fbf46d3cbaad11032f940f5497689f89846b894e87a805741d4b2",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group656.lean"
+    },
+    "SecondAdaptiveOriginal190Group672": {
+      "sha256": "418cfedbde333fd07baf5d6dff071da6d6277c7b6de0e17c5bbd9cced7ca83f6",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group672.lean"
+    },
+    "SecondAdaptiveOriginal190Group688": {
+      "sha256": "6a8f1df0a9fda11daf06a5d286200e265177eec173de1e091734d229cb3307d4",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group688.lean"
+    },
+    "SecondAdaptiveOriginal190Group742": {
+      "sha256": "cd1ea095e4403d634d6e296426820f9e69c6f64ede8f647797e6e417410bc2ef",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group742.lean"
+    },
+    "SecondAdaptiveOriginal190Group758": {
+      "sha256": "fe8dade1460329195b9371e92f62a9aef34948b3af095d9f5a013bedc878bb52",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group758.lean"
+    },
+    "SecondAdaptiveOriginal190Group774": {
+      "sha256": "c928f09fc34852bdd19e7a97ba67e5b7b927e66c0aa3457df830d54a9620369a",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group774.lean"
+    },
+    "SecondAdaptiveOriginal190Group790": {
+      "sha256": "7afedd3470457caee483e32b5e2f019d165dee8e3c6945cc735eadb366b89d04",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190Group790.lean"
+    },
+    "SecondAdaptiveOriginal190NearGroup718": {
+      "sha256": "7c2f40e2581fa3a86ee395e9002a1907df067c01f1836988efba83e9c2dfd77d",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190NearGroup718.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup016": {
+      "sha256": "fd465f58cf196d76e7bc782982c19c1acefade3382fb4642e1430e4b6d1a0314",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup016.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup032": {
+      "sha256": "8af404da2eab272a33c57642c8d03eecdd2d94d1c24b686e0629bc070ccafe85",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup032.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup048": {
+      "sha256": "0fb562578ba389b5e1e0f1727cfa63a59e2aa13c819cf1c57f6d62d2f4867770",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup048.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup064": {
+      "sha256": "0a3c9f934fd6908b73b1252d6835021c38985af0d043196bd13caeb6869b10fc",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup064.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup080": {
+      "sha256": "f935282499302a292b6b75c1e49101a2b5b945848d1eb5325d2d1df3247f94e6",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup080.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup096": {
+      "sha256": "766f3cfbda0f28caed3dd83c2787273b0aaff2486b1127b28514f90a863148b1",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup096.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup112": {
+      "sha256": "b8a391b23cba43dcf713ff62a3196fbe6763606ef8e9288be7718c42cbdd428c",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup112.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup128": {
+      "sha256": "09ed91ef740544f213c09ea2b79a5ceebb57a308e0cbc852a644ddd598aecf2a",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup128.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup144": {
+      "sha256": "c06ddd22c64dff5151034f788e8c108732f9347ab874d0aa17aae39b42c64796",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup144.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup160": {
+      "sha256": "3bcb75f0b188e84ce340d13bcf5acf482c43669cf1c29a65d43654bf6245d178",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup160.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup176": {
+      "sha256": "fcf65c85e4dd027676dbd85499d5cb16d872bf50627bb746bfdee0e01f8af49c",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup176.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup192": {
+      "sha256": "4349a963b013ccc67ec69251341e2a5d0a4462a8ab56566363c6e39c0510af3c",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup192.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup208": {
+      "sha256": "acf6c9567f5ad6eb38cba612be36b7558a1e4ce74c391be26eb9e587d19c2645",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup208.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup224": {
+      "sha256": "179ad4dd5f7ac0f5257cbd7309c854a62c8ac0eed76ee43024a59ce7ff440096",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup224.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup240": {
+      "sha256": "ad45a30b9e2db09b742f94abe35a7d50c000e79ba5eda6092e795d3b61ff86eb",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup240.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup256": {
+      "sha256": "1014c8766e55196a1a3e2715d2ec7e58148116a311573745e7f17bb626a7225d",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup256.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup272": {
+      "sha256": "fd90e7fcbb812c030ee6deedcadbf628e82801e013c74114618618156d0134c7",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup272.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup288": {
+      "sha256": "58d093b962f069c95910e0bdd17319b36824b51da831545f07c39320b674b033",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup288.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup304": {
+      "sha256": "2fa9b0c60b535c8fd610ad71f6cf677dfe0276b3027141cb4988494013d8bbd4",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup304.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup320": {
+      "sha256": "859a10dac5c94799829825b553a7ddb7f2a87016b828fbae765a4982558bfae6",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup320.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup336": {
+      "sha256": "50bdf8cf5ce799bf34f41277be264ee4239c19aff11529a568f66ab1bc9cb0cf",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup336.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup352": {
+      "sha256": "acb8508865ffd7e76a029259110a9fb29fdfacaf287ca4b1d84688ad70dfc61d",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup352.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup368": {
+      "sha256": "6dab16b16abac45ed732e92c6a87a258364856c9a5af255a3ebe3a230254a8f4",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup368.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup384": {
+      "sha256": "37bf2793d8b774172ba590105b58b4245e4c105f426838b9c231da9f7fb4c7e0",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup384.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup695": {
+      "sha256": "122f6689c785a816bf13c54fef3f8ca5c32cae5671464f64ba6d01b7f4aeb4a7",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup695.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup699": {
+      "sha256": "f6cac1bdcbed9c2fbd93223c00c0f3edf195811234a16a67d73e1f426fb44ec8",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup699.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup703": {
+      "sha256": "0fad4fb0dcda95d5c0e3f2f703194cdd1d49b9d2cff8bfc9975e17e8beb73cf1",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup703.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup707": {
+      "sha256": "88f1f50fafc11f901559f7d75b8f92d6b10ca559d0a63dc4f00726fe4af426f7",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup707.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup711": {
+      "sha256": "14eceb8802e003be2e96d6c2f2255b265339a28c1a79509f6faee120d1808f26",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup711.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup715": {
+      "sha256": "4a6efeecf8373d79bb9f86de0252612da930895bf46ca2dbfb110b749ab95e04",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup715.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup722": {
+      "sha256": "a44ba58aba53c7d8c6bf5c694ff540f6c5b5e7b8a43bae4a5f4f9b0ec5f7c52f",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup722.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup726": {
+      "sha256": "b07093c6372f654180120d9c4e4b3e894b403548ee8580e1d3524b92c42db8a4",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup726.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup730": {
+      "sha256": "82c06d655373e6031712347d6f030c675fcb7cdfe903adfffdd82055a0b10422",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup730.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup734": {
+      "sha256": "890e4d1c72b858d569cf5f6d0b3f32257dcef0294aa9158d2ce08323c64c9c85",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup734.lean"
+    },
+    "SecondAdaptiveOriginal190AtlasGroup738": {
+      "sha256": "99ddf601b4260ca63a6f546f7e24572e530f346411c8c86ab6a02ccd81ef2158",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190AtlasGroup738.lean"
+    },
+    "SecondAdaptiveOriginal190PairSound": {
+      "sha256": "d3b81bd7f2e852f2fc0fae897c39201d95b817e55740c32bdb662e2901cfcd22",
+      "volume": "froude-lean-increment-2026-12-28-part03.zip",
+      "member": "SecondAdaptiveOriginal190PairSound.lean"
+    }
+  },
+  "volumes": {
+    "froude-lean-increment-2026-12-28-part01.zip": {
+      "sha256": "88be60b05ae68854c6b9fe588cc2092243648a4a00e034ecca7cf22a93d39a72",
+      "bytes": 296744,
+      "modules": 5
+    },
+    "froude-lean-increment-2026-12-28-part02.zip": {
+      "sha256": "0ab7bba1722655c99ffac6fdad8ee5cceb6be51ea6aa4ff0aef1ff87ebce4f6b",
+      "bytes": 311546,
+      "modules": 5
+    },
+    "froude-lean-increment-2026-12-28-part03.zip": {
+      "sha256": "8d9b4f2c4559aedcef84b651ddb39f7ca15a9fd4fcc48fa86800db1a39fb72a6",
+      "bytes": 185846,
+      "modules": 81
+    }
+  }
+}
