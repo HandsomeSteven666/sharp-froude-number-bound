@@ -1,0 +1,11 @@
+import SecondWeightedSparseAll379
+namespace Froude.RawSecondCandidate
+open Froude.RawFirstCandidate
+open scoped BigOperators
+noncomputable section
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem weightedQ88Block3840381:weightedSparseBlock3840379 88=(-7725421469765244381092426114335128929806074011568682536290099732086440758944996585799323615239127959618545818596941857437798474292899124273695561233941899189847017537541592701390657625156186777540506665494375277130243014645514240:ℤ):=by decide +kernel
+#print axioms weightedQ88Block3840381
+end
+end Froude.RawSecondCandidate

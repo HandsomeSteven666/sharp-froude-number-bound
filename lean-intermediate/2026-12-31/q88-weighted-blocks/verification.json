@@ -1,0 +1,207 @@
+{
+  "scope": "Partial verified source increment; physical nodes unchanged, 1321/2270; high region 48/997; next observation 44784 not certified end to end",
+  "compiler": "Lean 4.19.0",
+  "historical_options": [
+    "--trust=0",
+    "-j1",
+    "-s65536"
+  ],
+  "source_count": 13,
+  "importable_historical_source_count": 5,
+  "source_only_historical_check_count": 8,
+  "archival_transfer_recompiled": false,
+  "records": [
+    {
+      "source": "src/SecondWeightedQ88TailPrefix64382.lean",
+      "sha256": "baa9b20a8e39b88c1f695cb5ca0c125801ce49d8d8984491fecea23a6e1ab48e",
+      "bytes": 4480,
+      "status": "historical Lean kernel check completed with return code 0 and compiled object",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "d5e2ca20dde1ee22cf8f587ca0c1548500648c9f7f73e31ce31e75bb30e6999d",
+      "object_sha256": "026c0ef416d0b153139bfa0c30d67b1cf81ac1d162a14a2c736d419deb22fc2f",
+      "historical_log_sha256": "b62ed888e28df5ececc1fdbe84503df1d9f886e6869e06277aa73e479e057da3"
+    },
+    {
+      "source": "src/SecondWeightedQ88TailAll382.lean",
+      "sha256": "bcd078adb047de50c58decccf837f47c94b934fda12c927a3e105b69035be9b2",
+      "bytes": 10773,
+      "status": "historical Lean kernel check completed with return code 0 and compiled object",
+      "relative_imports": [
+        "SecondWeightedQ88TailPrefix64382"
+      ],
+      "historical_archive_sha256": "1c301b5abcb3698bb1986fca1be427b30a97275c637cc37afe1cbf10e4f8a2cb",
+      "object_sha256": "e6175deb910d44bf1b9072da7726629f69165cbdd51f692a12e43f2f8ac06c5c",
+      "historical_log_sha256": "1471a9245ddf788375324cb9ef774c9a116589991fe571c2991caf3203152202"
+    },
+    {
+      "source": "src/SecondWeightedQ88WideAll383.lean",
+      "sha256": "e28cb95c442cfe06c28ba09991a563c7cf3a5d6759da65c9ad3335551ebc54de",
+      "bytes": 10866,
+      "status": "historical Lean kernel check completed with return code 0 and compiled object",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "744fe083049d2f4b5204e9b99844514f3561328832a1792c26985f6e43cfca1b",
+      "object_sha256": "5db0f48ed833cfb3b47eddc61558c5bc8569780594156aef85afb6bbda787e92",
+      "historical_log_sha256": "675aa2baec34356d3f29abe458fdd3a998cec4bfc6e05a01a00dc4d351c20e92"
+    },
+    {
+      "source": "src/SecondWeightedQ88Block5888All383.lean",
+      "sha256": "816e40d3a5b997574f9e543cbb6ef21391fb756443f85b29aff201348149bf83",
+      "bytes": 12517,
+      "status": "historical Lean kernel check completed with return code 0 and compiled object",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "22cd07e491730e67a54a0fcd8b09e0bfb26a71f8a547af1b72905e585ff832dc",
+      "object_sha256": "f319a61d177d1eb0277e2708ee0d0009eacf5009504cbaed5937d6b0e411e112",
+      "historical_log_sha256": "118a4a2aa63044ce384ea2a539625524fa4f3617ca494c0ca7d27ced93ce932c"
+    },
+    {
+      "source": "src/SecondWeightedQ88Block6400All383.lean",
+      "sha256": "a5b2e9757ca032e7669cda2e11ffb7084356966fe8cb681127f0f1557ad4cefc",
+      "bytes": 24129,
+      "status": "historical Lean kernel check completed with return code 0 and compiled object",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "db2cf8f55a8471452776aa15a9e59ad1cfd26769f23fcc4fab305ee8a5729427",
+      "object_sha256": "e48832e57268a1283c76a0a96deabc9aae18eb86ba37d3a725389fd688e787c4",
+      "historical_log_sha256": "d1f66e80da3fc2d1543c7b029ef3ef0e75617636bc21105b3ad68f8e843d470d"
+    },
+    {
+      "source": "source-only/SecondWeightedDiffPositive380.lean",
+      "sha256": "4bccdf3ba7dbd869d80a5b84ae02dd1e217c6f6556f76fd7236d1039742ba0e6",
+      "bytes": 844,
+      "status": "historical Lean source check completed with return code 0; no compiled object archived for this check",
+      "relative_imports": [
+        "SecondWeightedSparseAll379",
+        "SecondSparseQBlock0379"
+      ],
+      "historical_archive_sha256": "2b067cbcb20d012a85274fd7efe9467846bcd0c866d96b35cc2e07c580c07a49",
+      "historical_log_sha256": "7fe63c133a1a62fe1938296b7bf0d17de8c9b9394e57cd37d30e361a1dfdbbcd",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "source-only/SecondWeightedSparseQ0380.lean",
+      "sha256": "f7aad5cc5feadc7c989e1696aac2c0117f6b7aeb555c954c5a33cd7cbaf7b217",
+      "bytes": 4522,
+      "status": "historical Lean source check completed with return code 0; no compiled object archived for this check",
+      "relative_imports": [
+        "SecondWeightedSparseAll379",
+        "SecondSparseQBlock0379"
+      ],
+      "historical_archive_sha256": "2b067cbcb20d012a85274fd7efe9467846bcd0c866d96b35cc2e07c580c07a49",
+      "historical_log_sha256": "4abe0e9b89cd3e61aa5c813967a6acdee1946ee3c43dad9207edc4535dbef7ff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "source-only/SecondWeightedSparseQ256All381.lean",
+      "sha256": "d0cfbd8ab52b137801fbeaa8fdeea0b58507134231ffe2643f85d1982000adfe",
+      "bytes": 1076,
+      "status": "historical Lean source check completed with return code 0; no compiled object archived for this check",
+      "relative_imports": [
+        "SecondWeightedSparseQ256First4380",
+        "SecondWeightedSparseQ256Next4_380",
+        "SecondWeightedSparseQ256Next8_380",
+        "SecondWeightedSparseQ256Next12_380"
+      ],
+      "historical_archive_sha256": "2b067cbcb20d012a85274fd7efe9467846bcd0c866d96b35cc2e07c580c07a49",
+      "historical_log_sha256": "0ceb0b83d7ce73c804f4edb3882f328bd80650d9503950a2baee8fec67c0a382",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "source-only/SecondWeightedQ88Block768381.lean",
+      "sha256": "fc8095f94cc8591d769a85a33550428571e9de802300067c35301e181eb01241",
+      "bytes": 585,
+      "status": "historical Lean source check completed with return code 0; no compiled object archived for this check",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "2b067cbcb20d012a85274fd7efe9467846bcd0c866d96b35cc2e07c580c07a49",
+      "historical_log_sha256": "e8807f979e2b3c08f209e26614314d678192bd42c32318ad0cdc20ce619123d8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "source-only/SecondWeightedQ88Block3840381.lean",
+      "sha256": "8889ff36edddb10d0b418e59893606f798bb3fcca4d3dd4c13f4f31a3560267f",
+      "bytes": 594,
+      "status": "historical Lean source check completed with return code 0; no compiled object archived for this check",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "2b067cbcb20d012a85274fd7efe9467846bcd0c866d96b35cc2e07c580c07a49",
+      "historical_log_sha256": "d77b0c75850bf645901a6372952839eed17ebc9378a86382ab94c9931bcf6d50",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "source-only/SecondWeightedQ88Block4352381.lean",
+      "sha256": "f1b45d32ef4a051b6882174cea426ae914c83c8521546c0beaf6ac7f8602dc5f",
+      "bytes": 596,
+      "status": "historical Lean source check completed with return code 0; no compiled object archived for this check",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "2b067cbcb20d012a85274fd7efe9467846bcd0c866d96b35cc2e07c580c07a49",
+      "historical_log_sha256": "f5dbc482642031ebf299cd98bf98657b27e00f1e452dc7023bbdea2deed45c08",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "source-only/SecondWeightedQ88Block4864381.lean",
+      "sha256": "34ac0139e0ceef162ceb43ac7022c9da23a65d99e8131344eada1909659409f2",
+      "bytes": 597,
+      "status": "historical Lean source check completed with return code 0; no compiled object archived for this check",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "2b067cbcb20d012a85274fd7efe9467846bcd0c866d96b35cc2e07c580c07a49",
+      "historical_log_sha256": "6c776de295bab69b35f8d8aadc5ab572bae93cc650c6a09f27c42248df3dc4c3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "source": "source-only/SecondWeightedQ88Block5376381.lean",
+      "sha256": "cc23cdbd478e4a71a66ef588b426a5055946e44cca3c260fb98233d381d49e38",
+      "bytes": 598,
+      "status": "historical Lean source check completed with return code 0; no compiled object archived for this check",
+      "relative_imports": [
+        "SecondWeightedSparseAll379"
+      ],
+      "historical_archive_sha256": "2b067cbcb20d012a85274fd7efe9467846bcd0c866d96b35cc2e07c580c07a49",
+      "historical_log_sha256": "625cc0811293ec9e0df54de0a34aaa3f1f2cb3129f07c7e4c082391b4fbda4d3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

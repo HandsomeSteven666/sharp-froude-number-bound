@@ -40,3 +40,7 @@ Use `make cross-check JOBS=4` to repeat the calculation at 256-bit precision wit
 ## Lean checkpoint — 30 December 2026
 
 [Adaptive residual source checkpoint](./lean-intermediate/2026-12-30/adaptive-residual-checkpoint/README.md): 1,321/2,270 strict nodes (48/997 high-region), including actual kernel-checked physical observations 44736, 44752 and 44768. The next high observation is unresolved, and the full sharp-bound theorem remains unfinished in Lean. This is a source-only intermediate increment, not a complete standalone replay bundle.
+
+## Lean checkpoint — 31 December 2026
+
+[Weighted correction source increment for q = 88](lean-intermediate/2026-12-31/q88-weighted-blocks/README.md): four additional complete weighted block identities, with further source-only arithmetic checks explicitly distinguished. This archival source increment does not certify observation 44784 or change the physical-node milestone of 1,321/2,270 (48/997 high-region). The global theorem remains unfinished in Lean.
