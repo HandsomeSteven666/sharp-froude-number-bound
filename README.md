@@ -36,3 +36,7 @@ Use `make cross-check JOBS=4` to repeat the calculation at 256-bit precision wit
 ## Lean checkpoint — 28 December 2026
 
 [Second-candidate Cartesian observation 190 source-only checkpoint](lean-intermediate/2026-12-28/cartesian-190-cell-certificate/README.md). All 799 original correction and deep-cell numerical pairs at this point have been checked; the final literal-cache aggregation and weighted residual gate are not yet kernel-certified. The global sharp-bound theorem remains unfinished in Lean. Earlier materials are unchanged.
+
+## Lean checkpoint — 30 December 2026
+
+[Adaptive residual source checkpoint](./lean-intermediate/2026-12-30/adaptive-residual-checkpoint/README.md): 1,321/2,270 strict nodes (48/997 high-region), including actual kernel-checked physical observations 44736, 44752 and 44768. The next high observation is unresolved, and the full sharp-bound theorem remains unfinished in Lean. This is a source-only intermediate increment, not a complete standalone replay bundle.
